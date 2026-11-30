@@ -11,6 +11,9 @@
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 잠금 화면 + 암호화된 현황판 본문(PBKDF2-SHA256 300,000회 → AES-256-GCM) |
+| `assets/babamba_office.png` | 바밤바 캐릭터 원본 일러스트(히어로 배너용) |
+| `assets/babamba_office_hero.webp` | 히어로 배너용 경량본(현황판 안에 base64로도 함께 심김) |
+| `assets/babamba_icon.png` · `babamba_icon_180.png` | 아이폰 홈 화면 추가용 아이콘 |
 | `404.html` | 잘못된 경로로 들어왔을 때 첫 화면(`/`)으로 보냄 |
 
 ## 참고
