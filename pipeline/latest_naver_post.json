@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T19:30:00+09:00",
+  "updated_at": "2026-12-13T07:45:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post76_toothbrush",
-  "title": "소닉케어 다이아몬드클린 9000, 크리스마스 선물로 고른 이유",
-  "target_keyword": "소닉케어 다이아몬드클린 9000",
-  "category": "아빠 그루밍",
-  "char_count": 2241,
+  "post_id": "blog_post77_sparal",
+  "title": "부모님 크리스마스 선물, 스파알 다리 마사지기 고른 이유",
+  "target_keyword": "스파알 다리 마사지기",
+  "category": "선물 큐레이션",
+  "char_count": 2417,
   "tags": [
-    "소닉케어다이아몬드클린9000",
-    "다이아몬드클린9000",
-    "필립스소닉케어",
-    "전동칫솔선물",
-    "아빠선물",
-    "남편선물",
+    "스파알다리마사지기",
+    "다리마사지기",
+    "부모님선물",
     "크리스마스선물",
-    "아빠그루밍",
-    "전동칫솔추천",
-    "압력센서",
-    "칫솔모교체주기",
-    "구강관리",
-    "HX9912",
+    "무선다리마사지기",
+    "종아리마사지기",
+    "공기압마사지기",
+    "온열마사지기",
+    "효도선물",
+    "선물추천",
+    "다리붓기",
+    "육아일상",
+    "보통아빠",
     "쿠팡파트너스"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
@@ -28,30 +28,30 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "도입부 요약 아래 (첫 번째 소제목 ■ 선물로 전동칫솔을 고른 이유 위)"
+      "position": "도입부 [한 줄 요약] 아래 · 첫 소제목 ■ 부모님 댁에 다리 마사지기를 고른 이유 위"
     },
     {
       "order": 2,
-      "name": "naver_02_glass.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_glass.jpg",
-      "position": "■ 이 모델이 선물값을 하는 세 가지 본문 아래"
+      "name": "naver_02_fold.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_fold.jpg",
+      "position": "■ 이 제품이 선물값을 하는 세 가지 본문 아래"
     },
     {
       "order": 3,
-      "name": "naver_03_modes.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_modes.jpg",
-      "position": "■ 선물 전에 확인할 두 가지 본문 아래"
+      "name": "naver_03_sole.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_sole.jpg",
+      "position": "■ 실제로 받으면 확인할 순서 본문 아래"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9912/51 블랙 1개",
-    "product_id": "7183697050",
-    "item_id": "4007478907",
-    "origin_price": 407000,
-    "sale_price": 199000,
-    "discount_rate": 51,
-    "short_url": "https://link.coupang.com/a/jp6xlsfDYy",
-    "checked_at": "2026-12-12T19:12:00+09:00"
+    "product": "스파알 포터블 다리 마사지기 PRO V2 (에이치엘비글로벌)",
+    "product_id": "9806159025",
+    "item_id": "29366065782",
+    "origin_price": 398000,
+    "sale_price": 179000,
+    "discount_rate": 55,
+    "short_url": "https://link.coupang.com/a/jqWJRjIUQ8",
+    "checked_at": "2026-12-13T07:30:00+09:00"
   }
 }
