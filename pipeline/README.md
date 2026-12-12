@@ -18,7 +18,7 @@
    - 아이폰 사파리를 통해 네이버 블로그 스마트에디터에 접속하여:
      1. 제목 (`title`) 입력
      2. 본문 텍스트 복사 및 붙여넣기
-     3. 이미지 3장 다운로드 후 본문 해당 위치에 삽입
+     3. 사진 3장 다운로드 후, `latest_naver_post.json`의 `images[].position` 지시 위치에 삽입
      4. 태그 (`tags`) 등록
      5. **'임시저장'** 실행 완료
 
@@ -31,6 +31,36 @@
 ## 🔗 고정 RAW URL 목록 (인증 없이 접근 가능)
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
-- **대표 이미지 1**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg`
-- **대표 이미지 2**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_iso.jpg`
-- **대표 이미지 3**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_size.jpg`
+
+### 🖼️ 현재 게시분 사진 3장 (2026-12-12 19:30 등록분)
+파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
+
+| 순서 | 파일명 | RAW URL | 본문 위치 |
+|---|---|---|---|
+| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 도입부 요약 아래 (첫 소제목 위) |
+| 2 | `naver_02_glass.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_glass.jpg` | 세 가지 본문(선물값을 하는 이유) 아래 |
+| 3 | `naver_03_modes.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_modes.jpg` | 확인할 두 가지 본문 아래 |
+
+**원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
+
+---
+
+## 📄 현재 원고 예시 (2026-12-12 19:30 기준)
+```json
+{
+  "updated_at": "2026-12-12T19:30:00+09:00",
+  "status": "ready_for_naver",
+  "post_id": "blog_post76_toothbrush",
+  "title": "소닉케어 다이아몬드클린 9000, 크리스마스 선물로 고른 이유",
+  "target_keyword": "소닉케어 다이아몬드클린 9000",
+  "category": "아빠 그루밍",
+  "char_count": 2241,
+  "images": [
+    { "order": 1, "name": "naver_01_main.jpg" },
+    { "order": 2, "name": "naver_02_glass.jpg" },
+    { "order": 3, "name": "naver_03_modes.jpg" }
+  ]
+}
+```
+- 원고 본문 2,241자, 태그 14개, 쿠팡 파트너스 단축 링크 1개(정가 407,000원 → 199,000원, 51%).
+- 이전 회차 사진(`naver_02_iso.jpg`, `naver_03_size.jpg`)은 파일만 남아 있고 지금 원고에는 쓰지 않습니다.
