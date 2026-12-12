@@ -1,0 +1,46 @@
+{
+  "updated_at": "2026-12-12T09:15:00+09:00",
+  "status": "ready_for_naver",
+  "post_id": "blog_post74_carseat",
+  "title": "다이치 블리바 360 시즌2, 신생아부터 12세까지 한 자리 카시트",
+  "target_keyword": "다이치 블리바 360",
+  "category": "육아 실전템",
+  "char_count": 2579,
+  "tags": [
+    "다이치블리바360",
+    "블리바360시즌2",
+    "신생아카시트",
+    "회전형카시트",
+    "카시트추천",
+    "아이사이즈카시트",
+    "ISOFIX카시트",
+    "유아카시트",
+    "12세카시트",
+    "육아실전템",
+    "겨울외출준비",
+    "육아용품",
+    "아빠육아",
+    "쿠팡파트너스"
+  ],
+  "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
+  "images": [
+    {
+      "order": 1,
+      "name": "naver_01_main.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
+      "position": "도입부 요약 아래 (첫 번째 소제목 위)"
+    },
+    {
+      "order": 2,
+      "name": "naver_02_iso.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_iso.jpg",
+      "position": "두 번째 소제목(베이스와 지지대) 본문 아래"
+    },
+    {
+      "order": 3,
+      "name": "naver_03_size.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_size.jpg",
+      "position": "세 번째 소제목(신생아부터 12세까지) 본문 아래"
+    }
+  ]
+}
