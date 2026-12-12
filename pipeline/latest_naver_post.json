@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T09:15:00+09:00",
+  "updated_at": "2026-12-12T19:30:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post74_carseat",
-  "title": "다이치 블리바 360 시즌2, 신생아부터 12세까지 한 자리 카시트",
-  "target_keyword": "다이치 블리바 360",
-  "category": "육아 실전템",
-  "char_count": 2579,
+  "post_id": "blog_post76_toothbrush",
+  "title": "소닉케어 다이아몬드클린 9000, 크리스마스 선물로 고른 이유",
+  "target_keyword": "소닉케어 다이아몬드클린 9000",
+  "category": "아빠 그루밍",
+  "char_count": 2241,
   "tags": [
-    "다이치블리바360",
-    "블리바360시즌2",
-    "신생아카시트",
-    "회전형카시트",
-    "카시트추천",
-    "아이사이즈카시트",
-    "ISOFIX카시트",
-    "유아카시트",
-    "12세카시트",
-    "육아실전템",
-    "겨울외출준비",
-    "육아용품",
-    "아빠육아",
+    "소닉케어다이아몬드클린9000",
+    "다이아몬드클린9000",
+    "필립스소닉케어",
+    "전동칫솔선물",
+    "아빠선물",
+    "남편선물",
+    "크리스마스선물",
+    "아빠그루밍",
+    "전동칫솔추천",
+    "압력센서",
+    "칫솔모교체주기",
+    "구강관리",
+    "HX9912",
     "쿠팡파트너스"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
@@ -28,19 +28,30 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "도입부 요약 아래 (첫 번째 소제목 위)"
+      "position": "도입부 요약 아래 (첫 번째 소제목 ■ 선물로 전동칫솔을 고른 이유 위)"
     },
     {
       "order": 2,
-      "name": "naver_02_iso.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_iso.jpg",
-      "position": "두 번째 소제목(베이스와 지지대) 본문 아래"
+      "name": "naver_02_glass.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_glass.jpg",
+      "position": "■ 이 모델이 선물값을 하는 세 가지 본문 아래"
     },
     {
       "order": 3,
-      "name": "naver_03_size.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_size.jpg",
-      "position": "세 번째 소제목(신생아부터 12세까지) 본문 아래"
+      "name": "naver_03_modes.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_modes.jpg",
+      "position": "■ 선물 전에 확인할 두 가지 본문 아래"
     }
-  ]
+  ],
+  "offer": {
+    "platform": "coupang_partners",
+    "product": "필립스 소닉케어 다이아몬드클린 9000 전동칫솔 HX9912/51 블랙 1개",
+    "product_id": "7183697050",
+    "item_id": "4007478907",
+    "origin_price": 407000,
+    "sale_price": 199000,
+    "discount_rate": 51,
+    "short_url": "https://link.coupang.com/a/jp6xlsfDYy",
+    "checked_at": "2026-12-12T19:12:00+09:00"
+  }
 }
