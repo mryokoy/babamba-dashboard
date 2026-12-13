@@ -41,14 +41,14 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
-### 🖼️ 현재 게시분 사진 3장 (2026-12-13 19:40 등록분)
+### 🖼️ 현재 게시분 사진 3장 (2026-12-14 07:30 등록분)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 
 | 순서 | 파일명 | RAW URL | 본문 위치 |
 |---|---|---|---|
 | 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 도입부 요약 아래 (첫 소제목 위) |
-| 2 | `naver_02_pour.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_pour.jpg` | 부스러기와 모래에서 힘이 나오는 이유 본문 아래 |
-| 3 | `naver_03_sofa.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_sofa.jpg` | 아기 태우는 차에서 특히 유용한 세 가지 본문 아래 |
+| 2 | `naver_02_chicken.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_chicken.jpg` | 7.2L 용량 설명 본문 아래 |
+| 3 | `naver_03_basket.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_basket.jpg` | 12월에 잘 맞는 세 가지 본문 아래 |
 
 **원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
 
