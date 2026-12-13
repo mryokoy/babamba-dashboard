@@ -41,14 +41,14 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
-### 🖼️ 현재 게시분 사진 3장 (2026-12-13 07:45 등록분)
+### 🖼️ 현재 게시분 사진 3장 (2026-12-13 19:40 등록분)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 
 | 순서 | 파일명 | RAW URL | 본문 위치 |
 |---|---|---|---|
 | 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 도입부 요약 아래 (첫 소제목 위) |
-| 2 | `naver_02_fold.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_fold.jpg` | 이 제품이 선물값을 하는 세 가지 본문 아래 |
-| 3 | `naver_03_sole.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_sole.jpg` | 실제로 받으면 확인할 순서 본문 아래 |
+| 2 | `naver_02_pour.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_pour.jpg` | 부스러기와 모래에서 힘이 나오는 이유 본문 아래 |
+| 3 | `naver_03_sofa.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_sofa.jpg` | 아기 태우는 차에서 특히 유용한 세 가지 본문 아래 |
 
 **원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
 
@@ -57,19 +57,19 @@
 ## 📄 현재 원고 예시 (2026-12-13 07:45 기준)
 ```json
 {
-  "updated_at": "2026-12-13T07:45:00+09:00",
+  "updated_at": "2026-12-13T19:40:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post77_sparal",
-  "title": "부모님 크리스마스 선물, 스파알 다리 마사지기 고른 이유",
-  "target_keyword": "스파알 다리 마사지기",
-  "category": "선물 큐레이션",
-  "char_count": 2417,
+  "post_id": "blog_post79_carvac",
+  "title": "차량용 청소기 21000Pa, 아기 카시트 부스러기 3분에 끝",
+  "target_keyword": "차량용 청소기",
+  "category": "신박한 발견템",
+  "char_count": 2974,
   "images": [
     { "order": 1, "name": "naver_01_main.jpg" },
-    { "order": 2, "name": "naver_02_fold.jpg" },
-    { "order": 3, "name": "naver_03_sole.jpg" }
+    { "order": 2, "name": "naver_02_pour.jpg" },
+    { "order": 3, "name": "naver_03_sofa.jpg" }
   ]
 }
 ```
-- 원고 본문 2,417자, 태그 14개, 쿠팡 파트너스 단축 링크 1개(정가 398,000원 → 179,000원, 55%).
-- 이전 회차 사진(`naver_02_glass.jpg`, `naver_03_modes.jpg`, `naver_02_iso.jpg`, `naver_03_size.jpg`)은 파일만 남아 있고 지금 원고에는 쓰지 않습니다.
+- 원고 본문 2,974자(공백 포함), 태그 14개, 쿠팡 파트너스 단축 링크 1개(98,900원, 벤딕트 실버라이닝 퓨어 PRO 필터 패키지 세트 VDT-V20B).
+- 이전 회차 사진(`naver_02_fold.jpg`, `naver_03_sole.jpg`, `naver_02_glass.jpg`, `naver_03_modes.jpg`, `naver_02_iso.jpg`, `naver_03_size.jpg`)은 파일만 남아 있고 지금 원고에는 쓰지 않습니다.
