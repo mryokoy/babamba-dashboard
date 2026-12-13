@@ -52,6 +52,8 @@
     "sale_price": 179000,
     "discount_rate": 55,
     "short_url": "https://link.coupang.com/a/jqWJRjIUQ8",
+    "naver_connect_preferred": true,
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products) naver.me 발급 가능 시 우선 교체, 불가 시 기존 쿠팡 링크 유지",
     "checked_at": "2026-12-13T07:30:00+09:00"
   }
 }
