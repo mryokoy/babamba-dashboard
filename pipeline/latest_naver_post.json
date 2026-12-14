@@ -1,25 +1,23 @@
 {
-  "updated_at": "2026-12-14T19:35:00+09:00",
+  "updated_at": "2026-12-15T07:50:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post82_evening_vest",
-  "title": "발열조끼 살 때 3단계 온도보다 배터리 표기를 먼저 보는 이유",
-  "target_keyword": "발열조끼",
-  "category": "선물 큐레이션",
-  "char_count": 2506,
+  "post_id": "blog_post83_morning_kimchi328",
+  "title": "김치냉장고 스탠드형 328L, 뚜껑형과 갈리는 기준 3가지",
+  "target_keyword": "김치냉장고 스탠드형",
+  "category": "살림·생활 꿀템",
+  "char_count": 2455,
   "tags": [
-    "발열조끼",
-    "발열조끼추천",
-    "블랙야크발열조끼",
-    "겨울발열조끼",
-    "방한조끼",
-    "남자겨울조끼",
-    "아버지선물",
-    "크리스마스선물",
-    "겨울출근길",
-    "야간배달",
-    "발열조끼보조배터리",
-    "발열조끼세탁",
-    "겨울방한용품",
+    "김치냉장고",
+    "김치냉장고추천",
+    "스탠드형김치냉장고",
+    "3도어김치냉장고",
+    "김치냉장고328L",
+    "삼성비스포크김치플러스",
+    "김치냉장고설치",
+    "김장철김치냉장고",
+    "김치냉장고고르는법",
+    "주방가전",
+    "혼수김치냉장고",
     "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
@@ -28,36 +26,36 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "도입부 [한 줄 요약] 바로 아래 · 첫 소제목 ■ 첫 번째 함정 위"
+      "position": "도입부 [한 줄 요약] 바로 아래 · 첫 CTA 위"
     },
     {
       "order": 2,
-      "name": "naver_02_model.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_model.jpg",
-      "position": "■ 두 번째, 43도가 64도보다 나은 이유 본문 아래 · 세 번째 무게와 세탁 앞"
+      "name": "naver_02_angle.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_angle.jpg",
+      "position": "■ 두 번째, 3도어는 '칸마다 따로' 여는 구조입니다 본문 아래"
     },
     {
       "order": 3,
-      "name": "naver_03_detail.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_detail.jpg",
-      "position": "■ 세 번째, 무게와 세탁 본문 아래 · 선물로 드릴 때 앞"
+      "name": "naver_03_front.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_front.jpg",
+      "position": "■ 오늘 가격으로 본 크기별 비교 표 아래"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "블랙야크 S-발열조끼 (배터리포함)",
-    "product_id": "332206928",
-    "item_id": "1061373152",
-    "vendor_item_id": "87464838033",
-    "price_text": "102,130원 (정가 104,000원, 1% 할인, 2026-12-14 저녁 쿠팡 파트너스 기준)",
-    "short_url": "https://link.coupang.com/a/jtqEL9TTTE",
+    "product": "[색상선택형] 삼성전자 비스포크 328L 김치플러스 3도어 냉장고 방문설치, 에센셜화이트, RQ33DG71J3EW",
+    "product_id": "8397541682",
+    "item_id": "24272920634",
+    "vendor_item_id": "91289410144",
+    "price_text": "1,135,250원 (정가 1,790,000원, 36% 할인, 2026-12-15 쿠팡 파트너스 기준)",
+    "short_url": "https://link.coupang.com/a/juhB9nKhgG",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '블랙야크 발열조끼' 또는 동급 발열조끼 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라.",
-    "checked_at": "2026-12-14T19:25:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '삼성 비스포크 김치플러스 328L 3도어' 또는 동급 스탠드형 김치냉장고 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 쿠팡·제조사 공식 제품 컷이다.",
+    "checked_at": "2026-12-15T07:45:00+09:00"
   },
   "tistory_note": {
-    "title": "발열조끼 블랙야크 S-발열조끼, 3단계 43도가 오래 가는 이유",
-    "status": "draft_saved_2026-12-14T19:25:00+09:00",
-    "difference": "티스토리는 소비자원 시험표·단계별 온도·무게·대안 비교 중심, 네이버는 선물 고민과 구매 함정 중심으로 따로 씀"
+    "title": "보일러 난방수 45도와 60도, 가스비 갈리는 이유와 설정 기준",
+    "status": "draft_saved_2026-12-15T07:37:00+09:00",
+    "difference": "티스토리는 콘덴싱 환수 온도·실험 효율·제조사 설정 범위 중심의 순수 정보글(제휴 0건), 네이버는 김치냉장고 구매 판단(뚜껑형·스탠드형·설치 동선·가격 비교)으로 완전히 다른 주제·각도"
   }
 }
