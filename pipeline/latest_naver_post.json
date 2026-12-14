@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-14T07:30:00+09:00",
+  "updated_at": "2026-12-14T19:35:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post80_airfryer",
-  "title": "에어프라이어 7.2L 필립스 NA342, 닭다리 10개가 한 번에",
-  "target_keyword": "에어프라이어 7.2L",
-  "category": "살림·생활 꿀템",
-  "char_count": 2601,
+  "post_id": "blog_post82_evening_vest",
+  "title": "발열조끼 살 때 3단계 온도보다 배터리 표기를 먼저 보는 이유",
+  "target_keyword": "발열조끼",
+  "category": "선물 큐레이션",
+  "char_count": 2506,
   "tags": [
-    "에어프라이어",
-    "에어프라이어7.2L",
-    "필립스에어프라이어",
-    "NA342",
-    "대용량에어프라이어",
-    "보이는에어프라이어",
-    "4인가족에어프라이어",
-    "주방가전",
-    "겨울집밥",
-    "살림템",
-    "신혼살림",
-    "주부살림",
-    "보통아빠",
-    "쿠팡파트너스"
+    "발열조끼",
+    "발열조끼추천",
+    "블랙야크발열조끼",
+    "겨울발열조끼",
+    "방한조끼",
+    "남자겨울조끼",
+    "아버지선물",
+    "크리스마스선물",
+    "겨울출근길",
+    "야간배달",
+    "발열조끼보조배터리",
+    "발열조끼세탁",
+    "겨울방한용품",
+    "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
   "images": [
@@ -28,30 +28,36 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "도입부 [한 줄 요약] 바로 아래 · 첫 소제목 ■ 7.2L가 실제로 뭘 담는지 위"
+      "position": "도입부 [한 줄 요약] 바로 아래 · 첫 소제목 ■ 첫 번째 함정 위"
     },
     {
       "order": 2,
-      "name": "naver_02_chicken.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_chicken.jpg",
-      "position": "■ 7.2L가 실제로 뭘 담는지 본문 아래 · 들여다보이는 창 문단 앞"
+      "name": "naver_02_model.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_model.jpg",
+      "position": "■ 두 번째, 43도가 64도보다 나은 이유 본문 아래 · 세 번째 무게와 세탁 앞"
     },
     {
       "order": 3,
-      "name": "naver_03_basket.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_basket.jpg",
-      "position": "■ 12월에 특히 잘 맞는 세 가지 본문 아래 · 아쉬운 점 앞"
+      "name": "naver_03_detail.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_detail.jpg",
+      "position": "■ 세 번째, 무게와 세탁 본문 아래 · 선물로 드릴 때 앞"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "필립스 3000 시리즈 보이는 에어프라이어 7.2L NA342/00",
-    "product_id": "8490304104",
-    "item_id": "24573791176",
-    "price_text": "143,350원 (42% 할인, 2026-12-14 오전 쿠팡 파트너스 기준)",
-    "short_url": "https://link.coupang.com/a/jsBpUtiTlY",
+    "product": "블랙야크 S-발열조끼 (배터리포함)",
+    "product_id": "332206928",
+    "item_id": "1061373152",
+    "vendor_item_id": "87464838033",
+    "price_text": "102,130원 (정가 104,000원, 1% 할인, 2026-12-14 저녁 쿠팡 파트너스 기준)",
+    "short_url": "https://link.coupang.com/a/jtqEL9TTTE",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '필립스 에어프라이어 NA342' 또는 동급 7.2L 모델 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지",
-    "checked_at": "2026-12-14T07:22:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '블랙야크 발열조끼' 또는 동급 발열조끼 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라.",
+    "checked_at": "2026-12-14T19:25:00+09:00"
+  },
+  "tistory_note": {
+    "title": "발열조끼 블랙야크 S-발열조끼, 3단계 43도가 오래 가는 이유",
+    "status": "draft_saved_2026-12-14T19:25:00+09:00",
+    "difference": "티스토리는 소비자원 시험표·단계별 온도·무게·대안 비교 중심, 네이버는 선물 고민과 구매 함정 중심으로 따로 씀"
   }
 }
