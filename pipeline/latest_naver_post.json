@@ -1,23 +1,25 @@
 {
-  "updated_at": "2026-12-15T19:45:00+09:00",
+  "updated_at": "2026-12-16T20:36:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post85_evening_br201kr",
-  "title": "닌자 블렌더 BR201KR, 얼음까지 갈리는 2.1L 피처의 아침",
-  "target_keyword": "닌자 블렌더 BR201KR",
-  "category": "살림·생활 꿀템",
-  "char_count": 2846,
+  "post_id": "blog_post86_evening_f25steam",
+  "title": "로보락 F25 Steam, 겨울 아기방 바닥 기름때 녹여 닦는 물걸레청소기",
+  "target_keyword": "로보락 F25 Steam",
+  "category": "신박한 발견템",
+  "char_count": 3585,
   "tags": [
-    "닌자블렌더",
-    "BR201KR",
-    "닌자프로페셔널블렌더",
-    "블렌더추천",
-    "믹서기추천",
-    "스무디블렌더",
-    "얼음분쇄",
-    "주방가전",
+    "로보락F25Steam",
+    "로보락",
+    "F25Steam",
+    "물걸레청소기",
+    "스팀청소기",
+    "무선청소기",
+    "습건식청소기",
+    "물걸레청소기추천",
+    "아기방청소",
+    "겨울청소",
+    "로보락청소기",
     "살림꿀템",
-    "신혼살림",
-    "연말선물",
+    "신박한발견템",
     "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
@@ -30,32 +32,32 @@
     },
     {
       "order": 2,
-      "name": "naver_02_counter.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_counter.jpg",
-      "position": "'세 번째, 2.1L 피처는 완성 음료 2.1L가 아닙니다' 본문 아래"
+      "name": "naver_02_stain.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_stain.jpg",
+      "position": "'■ 첫 번째, 기름때는 문지르기 전에 데워야 합니다' 본문 아래 (두 번째 섹션 위)"
     },
     {
       "order": 3,
-      "name": "naver_03_panel.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_panel.jpg",
-      "position": "'네 번째, 세척은 생각보다 단순합니다' 본문 아래"
+      "name": "naver_03_roller.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_roller.jpg",
+      "position": "'■ 세 번째, 젖은 걸레 냄새는 도크가 맡습니다' 본문 아래 (네 번째 섹션 위)"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "닌자 프로페셔널 블렌더 2.0, BR201KR",
-    "product_id": "8527603747",
-    "item_id": "24691428669",
-    "vendor_item_id": "91701244753",
-    "price_text": "128,900원 (정가 249,000원, 48% 할인, 로켓배송, 2026-12-15 쿠팡 파트너스 기준)",
-    "short_url": "https://link.coupang.com/a/ju6spE0ciO",
+    "product": "로보락 F25 Steam 무선 진공 물걸레 청소기, 화이트, WD6Y6A",
+    "product_id": "9674641990",
+    "price_text": "641,690원 (정가 690,000원, 7% 할인, 로켓배송, 2026-12-16 쿠팡 판매가 기준)",
+    "short_url": "https://link.coupang.com/a/jwOJfHg9qS",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '닌자 블렌더 BR201KR' 또는 동급 1200W 블렌더 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 샤크닌자코리아(제조사) 공식 제품 컷이다.",
-    "checked_at": "2026-12-15T19:45:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '로보락 F25 Steam' 또는 동급 스팀 물걸레청소기 naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 로보락 코리아 공식 제품 컷이다. 단축 링크는 쿠팡 파트너스 '간편 링크 만들기'로 발급한 공식 링크(lptag=AF5730191).",
+    "checked_at": "2026-12-16T20:36:00+09:00"
   },
   "tistory_note": {
-    "title": "닌자 블렌더 BR201KR, BN500KR 대신 고르는 1200W 기준",
-    "status": "draft_saved_2026-12-15T19:41:00+09:00",
-    "difference": "티스토리는 라인업 가격표·제조사 스펙표·잔 수 계산표 중심의 선물 기준 글(표 3개), 네이버는 아침 스무디 생활 후킹 중심의 살림 리뷰로 제목·구조·톤을 완전히 다르게 씀"
+    "title": "로보락 F25 Steam, 180도 스팀 물걸레가 기름때를 녹이는 원리",
+    "status": "draft_saved_2026-12-16T20:29:00+09:00",
+    "category": "신박한 발견템",
+    "adsense_mid_ad": true,
+    "difference": "티스토리는 F25 라인 5종 비교표·F25 Steam 스펙표·시험 수치 중심의 정보형(표 2개, H3 5개, 약 2,800자), 네이버는 겨울 아기방 바닥 경험담 후킹 중심의 살림 리뷰(약 3,600자)로 제목·구조·톤을 다르게 씀"
   }
 }
