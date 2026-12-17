@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-17T07:36:00+09:00",
+  "updated_at": "2026-12-17T20:22:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post87_morning_shoedryer",
-  "title": "아이슈 신발 건조기 FX-101, 비에 젖은 운동화 6시간에 뽀송",
-  "target_keyword": "아이슈 신발 건조기",
-  "category": "신박한 발견템",
-  "char_count": 2815,
+  "post_id": "blog_post88_evening_xm5",
+  "title": "소니 WH-1000XM5 노이즈캔슬링, 30시간 배터리가 편한 이유",
+  "target_keyword": "소니 WH-1000XM5",
+  "category": "선물 큐레이션",
+  "char_count": 2639,
   "tags": [
-    "아이슈신발건조기",
-    "아이프리",
-    "FX101",
-    "신발건조기",
-    "신발살균건조기",
-    "운동화건조기",
-    "젖은신발말리기",
-    "신발냄새제거",
-    "UV살균",
-    "겨울신발관리",
-    "신박한발견템",
-    "살림꿀템",
+    "소니WH1000XM5",
+    "WH1000XM5",
+    "소니헤드폰",
+    "노이즈캔슬링헤드폰",
+    "블루투스헤드폰",
+    "무선헤드폰",
+    "연말선물",
+    "크리스마스선물",
+    "아빠그루밍",
+    "재택회의",
+    "출퇴근헤드폰",
+    "선물큐레이션",
     "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
   "images": [
     {
       "order": 1,
-      "name": "naver_01_main.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
+      "name": "naver_01_headphone_case.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_headphone_case.jpg",
       "position": "도입부 [한 줄 요약] 아래 · 첫 CTA 위"
     },
     {
       "order": 2,
-      "name": "naver_02_uv.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_uv.jpg",
-      "position": "'■ 둘째, UV 램프가 신발 안쪽까지 들어갑니다' 본문 아래 (셋째 섹션 위)"
+      "name": "naver_02_headphone_front.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_headphone_front.jpg",
+      "position": "'■ 첫째, 소음을 잡는 힘은 마이크 8개에서 나옵니다' 본문 아래 (둘째 섹션 위)"
     },
     {
       "order": 3,
-      "name": "naver_03_timer.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_timer.jpg",
-      "position": "'■ 넷째, 한 번 말릴 때 전기요금은 200~300원 수준' 본문 아래 (신발 건조기 방식 비교 섹션 위)"
+      "name": "naver_03_earcup.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_earcup.jpg",
+      "position": "'■ 넷째, 통화 품질과 음질 스펙도 함께 봐야 합니다' 본문 아래 (다섯째 섹션 위)"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "아이프리 아이슈 신발 건조기, FX-101, 혼합색상",
-    "product_id": "31837081",
-    "price_text": "35,800원 (표시 정가 89,000원, 로켓배송, 2026-12-17 쿠팡 판매가 기준, 상품평 1,222개)",
-    "short_url": "https://link.coupang.com/a/jxzURM1gVU",
+    "product": "소니 노이즈캔슬링 블루투스 헤드폰 WH-1000XM5 (쿠팡 로켓배송 리스팅, 색상 옵션 4종)",
+    "product_id": "6557157200",
+    "price_text": "381,050원 (정가 519,000원, 26% 할인, 로켓배송, 평점 4.9·상품평 9,307건, 2026-12-17 가격추적 사이트 교차 확인 — 쿠팡 상품 페이지 직접 열람은 Akamai 403으로 막혀 단축 링크 302 리다이렉트(ctag=6557157200·lptag=AF5730191)로 상품 일치만 확인)",
+    "short_url": "https://link.coupang.com/a/jypYIuo9kq",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '신발 건조기' 또는 '아이프리 아이슈 FX-101' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 아이프리 아이슈 FX-101 공식 상세 컷(제품 컷·UV 컷어웨이·타이머 컷)이다. 단축 링크는 쿠팡 파트너스 '간편 링크 만들기'로 발급한 공식 링크(lptag=AF5730191).",
-    "checked_at": "2026-12-17T07:36:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 'WH-1000XM5' 또는 '소니 헤드폰' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 소니코리아 공식 제품 컷(미드나잇블루, 케이스 수납·3/4 정면·이어컵 측면)이며 본문에 색상이 미드나잇블루라고 적어 두었다. 단축 링크는 쿠팡 파트너스 '간편 링크 만들기'로 발급한 공식 링크(lptag=AF5730191).",
+    "checked_at": "2026-12-17T20:22:00+09:00"
   },
   "tistory_note": {
-    "title": "아기 입술 각질, 립밤은 생후 6개월부터? 피해야 할 성분 4가지",
-    "status": "draft_saved_2026-12-17T07:30:00+09:00",
-    "category": "아기 피부·보습",
+    "title": "겨울 자동차 예열 30초, 5분 공회전보다 주행이 나은 이유",
+    "status": "draft_saved_2026-12-17T20:16:00+09:00",
+    "category": "살림·생활 꿀템",
     "adsense_mid_ad": true,
-    "difference": "티스토리는 아기 입술 각질·립밤 성분 기준 정보글(약 1,750자, 표 1개·도표 이미지 1장, 내부 제휴 리뷰 링크), 네이버는 겨울·비 오는 날 신발 건조기 아이슈 FX-101 제휴 리뷰(약 2,800자)로 주제·구조·톤이 완전히 다름"
+    "difference": "티스토리는 겨울 시동 예열·공회전 기준 순수 정보글(약 2,570자, 표 1개·사진 2장·내부 정보글 링크, 제휴 링크·공정위 문구 0), 네이버는 소니 WH-1000XM5 제휴 리뷰(약 2,640자, 사진 3장)로 주제·구조·톤이 완전히 다름"
   }
 }
