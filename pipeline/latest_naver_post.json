@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-17T20:22:00+09:00",
+  "updated_at": "2026-12-18T07:40:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post88_evening_xm5",
-  "title": "소니 WH-1000XM5 노이즈캔슬링, 30시간 배터리가 편한 이유",
-  "target_keyword": "소니 WH-1000XM5",
-  "category": "선물 큐레이션",
-  "char_count": 2639,
+  "post_id": "blog_post89_morning_minix_dryer",
+  "title": "미닉스 미니건조기 PRO 3kg, 강력모드로 수건 10장 1시간 50분",
+  "target_keyword": "미닉스 미니건조기 PRO 3kg",
+  "category": "육아 실전템",
+  "char_count": 2273,
   "tags": [
-    "소니WH1000XM5",
-    "WH1000XM5",
-    "소니헤드폰",
-    "노이즈캔슬링헤드폰",
-    "블루투스헤드폰",
-    "무선헤드폰",
-    "연말선물",
-    "크리스마스선물",
-    "아빠그루밍",
-    "재택회의",
-    "출퇴근헤드폰",
-    "선물큐레이션",
+    "미닉스미니건조기",
+    "미니건조기",
+    "미니건조기PRO",
+    "3kg건조기",
+    "아기옷건조기",
+    "의류건조기",
+    "소형건조기",
+    "미닉스",
+    "육아가전",
+    "살림가전",
+    "겨울빨래",
+    "빨래건조",
     "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
   "images": [
     {
       "order": 1,
-      "name": "naver_01_headphone_case.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_headphone_case.jpg",
+      "name": "naver_01_main.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
       "position": "도입부 [한 줄 요약] 아래 · 첫 CTA 위"
     },
     {
       "order": 2,
-      "name": "naver_02_headphone_front.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_headphone_front.jpg",
-      "position": "'■ 첫째, 소음을 잡는 힘은 마이크 8개에서 나옵니다' 본문 아래 (둘째 섹션 위)"
+      "name": "naver_03_capacity.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_capacity.jpg",
+      "position": "'■ 첫째, 3kg은 수건 10장, 양말 50켤레입니다' 본문 아래 (둘째 섹션 위)"
     },
     {
       "order": 3,
-      "name": "naver_03_earcup.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_earcup.jpg",
-      "position": "'■ 넷째, 통화 품질과 음질 스펙도 함께 봐야 합니다' 본문 아래 (다섯째 섹션 위)"
+      "name": "naver_02_modes.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_modes.jpg",
+      "position": "'■ 둘째, 강력모드는 표준보다 34분 빠릅니다' 본문 아래 (셋째 섹션 위)"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "소니 노이즈캔슬링 블루투스 헤드폰 WH-1000XM5 (쿠팡 로켓배송 리스팅, 색상 옵션 4종)",
-    "product_id": "6557157200",
-    "price_text": "381,050원 (정가 519,000원, 26% 할인, 로켓배송, 평점 4.9·상품평 9,307건, 2026-12-17 가격추적 사이트 교차 확인 — 쿠팡 상품 페이지 직접 열람은 Akamai 403으로 막혀 단축 링크 302 리다이렉트(ctag=6557157200·lptag=AF5730191)로 상품 일치만 확인)",
-    "short_url": "https://link.coupang.com/a/jypYIuo9kq",
+    "product": "미닉스 미니건조기 PRO 3kg 소형 빨래 원룸 자취 의류 (쿠팡 리스팅, 색상·옵션별 판매가 상이)",
+    "product_id": "9637556697",
+    "price_text": "398,000원 (2026-12-18 가격추적 사이트 확인 — 같은 모델 다른 옵션은 378,100원부터, 최근 9일 398,000~472,000원 변동, 무료배송. 쿠팡 상품 페이지 직접 열람은 Akamai 403으로 막혀 단축 링크의 trac_ctag=9637556697·trac_lptag=AF5730191 쿠키로 상품 일치만 확인)",
+    "short_url": "https://link.coupang.com/a/jzfEJYj9RQ",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 'WH-1000XM5' 또는 '소니 헤드폰' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 소니코리아 공식 제품 컷(미드나잇블루, 케이스 수납·3/4 정면·이어컵 측면)이며 본문에 색상이 미드나잇블루라고 적어 두었다. 단축 링크는 쿠팡 파트너스 '간편 링크 만들기'로 발급한 공식 링크(lptag=AF5730191).",
-    "checked_at": "2026-12-17T20:22:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '미닉스 미니건조기' 또는 '미니건조기 PRO' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 미닉스 미니건조기 PRO 3kg 공식 상세 컷(판매처 상세 원본 축소 — 아치형 거실 연출 컷·강력모드/울·섬세 컷·3kg 용량 도표)이며 색상은 그레이지다. 단축 링크는 쿠팡 파트너스 간편 링크 만들기로 발급한 공식 링크(lptag=AF5730191). 같은 모델 다른 옵션(7463091333)은 간편 링크가 '지원하지 않는 URL'로 거절돼 9637556697 리스팅으로 발급했으니 본문의 '옵션별 판매가 확인' 안내를 그대로 두고 쓴다.",
+    "checked_at": "2026-12-18T07:40:00+09:00"
   },
   "tistory_note": {
-    "title": "겨울 자동차 예열 30초, 5분 공회전보다 주행이 나은 이유",
-    "status": "draft_saved_2026-12-17T20:16:00+09:00",
-    "category": "살림·생활 꿀템",
+    "title": "면도 후 붉어짐, 알코올 애프터셰이브가 오히려 독이 되는 이유",
+    "status": "draft_saved_2026-12-18T07:30:00+09:00",
+    "category": "아빠 그루밍",
     "adsense_mid_ad": true,
-    "difference": "티스토리는 겨울 시동 예열·공회전 기준 순수 정보글(약 2,570자, 표 1개·사진 2장·내부 정보글 링크, 제휴 링크·공정위 문구 0), 네이버는 소니 WH-1000XM5 제휴 리뷰(약 2,640자, 사진 3장)로 주제·구조·톤이 완전히 다름"
+    "difference": "티스토리는 면도 후 붉어짐·애프터셰이브 순수 정보글(공백 제외 약 1,660자, 표 1개·사진 2장·내부 정보글 링크, 제휴 링크·공정위 문구 0), 네이버는 미닉스 미니건조기 PRO 3kg 제휴 리뷰(2,273자, 사진 3장)로 주제·구조·톤이 완전히 다름"
   }
 }
