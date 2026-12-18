@@ -1,24 +1,26 @@
 {
-  "updated_at": "2026-12-18T07:40:00+09:00",
+  "updated_at": "2026-12-18T19:45:00+09:00",
   "status": "ready_for_naver",
-  "post_id": "blog_post89_morning_minix_dryer",
-  "title": "미닉스 미니건조기 PRO 3kg, 강력모드로 수건 10장 1시간 50분",
-  "target_keyword": "미닉스 미니건조기 PRO 3kg",
-  "category": "육아 실전템",
-  "char_count": 2273,
+  "post_id": "blog_post90_evening_johnvarvatos_artisan",
+  "title": "존바바토스 아티산 EDT 75ml, 3만 원대 남자 향수 고른 이유",
+  "target_keyword": "존바바토스 아티산 EDT 75ml",
+  "category": "선물 큐레이션",
+  "char_count": 3550,
+  "format": "네이버 평문 11단계 고정 포맷 (2026-12-18 재정비 · 첫 적용)",
   "tags": [
-    "미닉스미니건조기",
-    "미니건조기",
-    "미니건조기PRO",
-    "3kg건조기",
-    "아기옷건조기",
-    "의류건조기",
-    "소형건조기",
-    "미닉스",
-    "육아가전",
-    "살림가전",
-    "겨울빨래",
-    "빨래건조",
+    "존바바토스아티산",
+    "남자향수",
+    "존바바토스아티산EDT",
+    "남자향수추천",
+    "3만원대향수",
+    "아빠향수",
+    "남편선물",
+    "연말선물",
+    "크리스마스선물",
+    "시트러스우디",
+    "데일리향수",
+    "존바바토스",
+    "향수추천",
     "보통아빠"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
@@ -27,36 +29,36 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "도입부 [한 줄 요약] 아래 · 첫 CTA 위"
+      "position": "1차 CTA(👉 링크) 아래 · '■ 이걸 고른 이유' 위 — 본문 [사진1] 자리"
     },
     {
       "order": 2,
-      "name": "naver_03_capacity.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_capacity.jpg",
-      "position": "'■ 첫째, 3kg은 수건 10장, 양말 50켤레입니다' 본문 아래 (둘째 섹션 위)"
+      "name": "naver_02_notes.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_notes.jpg",
+      "position": "'■ 향이 이렇게 변합니다' 본문 아래 · '■ 실사용에서 체감되는 차이' 위 — 본문 [사진2] 자리"
     },
     {
       "order": 3,
-      "name": "naver_02_modes.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_modes.jpg",
-      "position": "'■ 둘째, 강력모드는 표준보다 34분 빠릅니다' 본문 아래 (셋째 섹션 위)"
+      "name": "naver_03_compare.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_compare.jpg",
+      "position": "'■ 같은 가격대에서 비교한다면' 본문 아래 · '■ 구매 전 체크리스트' 위 — 본문 [사진3] 자리"
     }
   ],
   "offer": {
     "platform": "coupang_partners",
-    "product": "미닉스 미니건조기 PRO 3kg 소형 빨래 원룸 자취 의류 (쿠팡 리스팅, 색상·옵션별 판매가 상이)",
-    "product_id": "9637556697",
-    "price_text": "398,000원 (2026-12-18 가격추적 사이트 확인 — 같은 모델 다른 옵션은 378,100원부터, 최근 9일 398,000~472,000원 변동, 무료배송. 쿠팡 상품 페이지 직접 열람은 Akamai 403으로 막혀 단축 링크의 trac_ctag=9637556697·trac_lptag=AF5730191 쿠키로 상품 일치만 확인)",
-    "short_url": "https://link.coupang.com/a/jzfEJYj9RQ",
+    "product": "존바바토스 아티산 오 드 뚜왈렛, 75ml, 1개 (쿠팡 로켓배송 리스팅, product 345494284)",
+    "product_id": "345494284",
+    "price_text": "30,520원 (2026-12-18 쿠팡 판매가 · 와우회원 26,160원 · 로켓배송 · 10ml당 4,069원. 다나와·쇼핑집사·타이밍·역대가 교차 확인: 최근 60일 평균 36,472원, 최근 30일 최고 43,090원, 12-15 30,520원으로 하락. 쿠팡 상품 페이지 직접 열람은 Akamai Access Denied로 막혀, 단축 링크 302 리다이렉트의 trac_ctag=345494284·trac_lptag=AF5730191로 상품 일치 확인)",
+    "short_url": "https://link.coupang.com/a/jz5kU1sPIG",
     "naver_connect_preferred": true,
-    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '미닉스 미니건조기' 또는 '미니건조기 PRO' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 공정위 문구는 본문 첫 줄에 있으니 그대로 두고, 쇼핑커넥트로 교체 시 문구만 네이버 쇼핑 커넥트 문구로 바꿔 달라. 사진 3장은 미닉스 미니건조기 PRO 3kg 공식 상세 컷(판매처 상세 원본 축소 — 아치형 거실 연출 컷·강력모드/울·섬세 컷·3kg 용량 도표)이며 색상은 그레이지다. 단축 링크는 쿠팡 파트너스 간편 링크 만들기로 발급한 공식 링크(lptag=AF5730191). 같은 모델 다른 옵션(7463091333)은 간편 링크가 '지원하지 않는 URL'로 거절돼 9637556697 리스팅으로 발급했으니 본문의 '옵션별 판매가 확인' 안내를 그대로 두고 쓴다.",
-    "checked_at": "2026-12-18T07:40:00+09:00"
+    "muse_note": "네이버 블로그는 쇼핑커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '존바바토스 아티산' 또는 '아티산 EDT 75ml' naver.me 발급이 가능하면 우선 교체, 불가하면 기존 쿠팡 링크 유지. 쇼핑커넥트로 교체 시 본문 첫 줄 공정위 문구만 '이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.'로 바꿔 달라. 본문 [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣으면 된다(1: 쿠팡 공식 대표 컷(박스+병), 2: 자체 제작 향 노트 도표, 3: 자체 제작 가격 비교표). 본문 소제목은 경험·이유형 4개('■ 이걸 고른 이유' 등)이고 '■ 아쉬운 점'·'■ 같은 가격대에서 비교한다면'·'■ 구매 전 체크리스트' 뒤 맨 아래 해시태그 14개까지 그대로 붙이면 된다.",
+    "checked_at": "2026-12-18T19:40:00+09:00"
   },
   "tistory_note": {
-    "title": "면도 후 붉어짐, 알코올 애프터셰이브가 오히려 독이 되는 이유",
-    "status": "draft_saved_2026-12-18T07:30:00+09:00",
-    "category": "아빠 그루밍",
-    "adsense_mid_ad": true,
-    "difference": "티스토리는 면도 후 붉어짐·애프터셰이브 순수 정보글(공백 제외 약 1,660자, 표 1개·사진 2장·내부 정보글 링크, 제휴 링크·공정위 문구 0), 네이버는 미닉스 미니건조기 PRO 3kg 제휴 리뷰(2,273자, 사진 3장)로 주제·구조·톤이 완전히 다름"
+    "title": "미정 — 티스토리 카카오 로그인 DKAPTCHA로 임시저장 보류(상세는 보고 참조)",
+    "status": "blocked_captcha",
+    "category": "",
+    "adsense_mid_ad": false,
+    "difference": "네이버는 존바바토스 아티산 EDT 75ml 제휴 리뷰(3,550자, 11단계 고정 포맷 첫 적용, 사진 3장, 해시태그 14개)"
   }
 }

@@ -41,14 +41,14 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
-### 🖼️ 현재 게시분 사진 3장 (2026-12-18 07:40 등록분 · 미닉스 미니건조기 PRO 3kg)
+### 🖼️ 현재 게시분 사진 3장 (2026-12-18 19:45 등록분 · 존바바토스 아티산 EDT 75ml)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 
 | 순서 | 파일명 | RAW URL | 본문 위치 |
 |---|---|---|---|
-| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 도입부 [한 줄 요약] 아래 · 첫 CTA 위 |
-| 2 | `naver_03_capacity.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_capacity.jpg` | ■ 첫째(3kg 용량) 본문 아래 · 둘째 섹션 위 |
-| 3 | `naver_02_modes.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_modes.jpg` | ■ 둘째(강력모드) 본문 아래 · 셋째 섹션 위 |
+| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 1차 CTA(👉 링크) 아래 · '■ 이걸 고른 이유' 위 — [사진1] |
+| 2 | `naver_02_notes.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_notes.jpg` | '■ 향이 이렇게 변합니다' 아래 · '■ 실사용에서 체감되는 차이' 위 — [사진2] |
+| 3 | `naver_03_compare.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_compare.jpg` | '■ 같은 가격대에서 비교한다면' 아래 · '■ 구매 전 체크리스트' 위 — [사진3] |
 
 **원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
 
