@@ -41,14 +41,14 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
-### 🖼️ 현재 게시분 사진 3장 (2026-12-19 19:30 등록분 · 브라운 체온계 IRT6520)
+### 🖼️ 현재 게시분 사진 3장 (2026-12-20 07:35 등록분 · 필립스 i9000 프레스티지 XP9205/30)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 
 | 순서 | 파일명 | RAW URL | 본문 위치 |
 |---|---|---|---|
-| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 1차 CTA(👉 링크) 아래 · '■ 새벽에 숫자 대신 색으로 보는 이유' 위 — [사진1] |
-| 2 | `naver_02_agesmart.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_agesmart.jpg` | '■ 새벽에 숫자 대신 색으로 보는 이유' 아래 · '■ 귀에 넣는 마지막 3초, 예열 팁과 ExacTemp' 위 — [사진2] |
-| 3 | `naver_03_case.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_case.jpg` | '■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — [사진3] |
+| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 1차 CTA(👉 링크) 아래 · '■ 굵어진 수염도 한 번에 넘기는 700만 컷' 위 — [사진1] |
+| 2 | `naver_02_head.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_head.jpg` | '■ 굵어진 수염도 한 번에 넘기는 700만 컷' 아래 · '■ 압력 센서가 "너무 세게 밀지 마세요"라고 알려줍니다' 위 — [사진2] |
+| 3 | `naver_03_station.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_station.jpg` | '■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — [사진3] |
 
 **원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
 
@@ -72,4 +72,5 @@
 }
 ```
 - 원고 본문 2,974자(공백 포함), 태그 14개, 쿠팡 파트너스 단축 링크 1개(98,900원, 벤딕트 실버라이닝 퓨어 PRO 필터 패키지 세트 VDT-V20B).
-- 이전 회차 사진(`naver_02_fold.jpg`, `naver_03_sole.jpg`, `naver_02_glass.jpg`, `naver_03_modes.jpg`, `naver_02_iso.jpg`, `naver_03_size.jpg`)은 파일만 남아 있고 지금 원고에는 쓰지 않습니다.
+- 이전 회차 사진(`naver_02_fold.jpg`, `naver_03_sole.jpg`, `naver_02_glass.jpg`, `naver_03_modes.jpg`, `naver_02_iso.jpg`, `naver_03_size.jpg`, `naver_02_agesmart.jpg`, `naver_03_case.jpg`)은 지금 원고에는 쓰지 않습니다.
+- 최신 회차(2026-12-20 아침): 필립스 i9000 프레스티지 XP9205/30 제휴 리뷰 4,384자(아빠 그루밍, 쇼핑커넥트 전용) · 사진 3장 `naver_01_main.jpg`(구성 공식 컷)·`naver_02_head.jpg`(헤드 클로즈업)·`naver_03_station.jpg`(세척 거치대).
