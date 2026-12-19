@@ -41,14 +41,14 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
-### 🖼️ 현재 게시분 사진 3장 (2026-12-19 07:25 등록분 · LG 스타일러 AI 오브제컬렉션 5벌 SC5MSR42S)
+### 🖼️ 현재 게시분 사진 3장 (2026-12-19 19:30 등록분 · 브라운 체온계 IRT6520)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 
 | 순서 | 파일명 | RAW URL | 본문 위치 |
 |---|---|---|---|
-| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 1차 CTA(👉 링크) 아래 · '■ 이걸 고른 이유' 위 — [사진1] |
-| 2 | `naver_02_inside.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_inside.jpg` | '■ 스팀이 실제로 하는 일' 아래 · '■ 실사용에서 체감되는 차이' 위 — [사진2] |
-| 3 | `naver_03_panel.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_panel.jpg` | '■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — [사진3] |
+| 1 | `naver_01_main.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg` | 1차 CTA(👉 링크) 아래 · '■ 새벽에 숫자 대신 색으로 보는 이유' 위 — [사진1] |
+| 2 | `naver_02_agesmart.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_agesmart.jpg` | '■ 새벽에 숫자 대신 색으로 보는 이유' 아래 · '■ 귀에 넣는 마지막 3초, 예열 팁과 ExacTemp' 위 — [사진2] |
+| 3 | `naver_03_case.jpg` | `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_case.jpg` | '■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — [사진3] |
 
 **원칙: 사진은 이 README의 목록이 아니라 `latest_naver_post.json`의 `images` 배열을 기준으로 읽습니다.** README 목록은 사람이 빠르게 확인하는 용도이며, 둘이 다르면 JSON이 항상 최신입니다.
 

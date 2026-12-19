@@ -1,68 +1,70 @@
 {
-  "updated_at": "2026-12-19T07:28:00+09:00",
-  "status": "ready_for_naver",
-  "post_id": "blog_post91_morning_lg_styler_ai_sc5msr42s",
-  "title": "LG 스타일러 AI 오브제컬렉션 5벌, 겨울 코트를 펴는 53분",
-  "target_keyword": "LG 스타일러 AI 오브제컬렉션 5벌",
-  "category": "살림·생활 꿀템",
-  "char_count": 4212,
+  "updated_at": "2026-12-19T19:32:00+09:00",
+  "status": "ready_for_muse",
+  "post_id": "blog_post92_evening_braun_irt6520",
+  "title": "브라운 체온계 IRT6520 새벽에 아기 재우며 재기 편한 3가지 이유",
+  "target_keyword": "브라운 체온계 IRT6520",
+  "category": "육아 실전템",
+  "char_count": 4129,
   "format": "네이버 평문 11단계 고정 포맷 (2026-12-18 재정비 · 쇼핑커넥트 전용)",
   "tags": [
-    "LG스타일러",
-    "스타일러",
-    "LG스타일러AI",
-    "오브제컬렉션",
-    "의류관리기",
-    "의류관리기추천",
-    "LG스타일러SC5MSR42S",
-    "겨울코트관리",
-    "패딩관리",
-    "코트관리",
-    "살림템",
-    "가전추천",
-    "신혼가전",
-    "육아가전",
-    "보통아빠"
+    "브라운체온계",
+    "브라운체온계IRT6520",
+    "IRT6520",
+    "브라운써모스캔",
+    "귀체온계",
+    "아기체온계",
+    "신생아체온계",
+    "육아필수템",
+    "육아템",
+    "출산준비물",
+    "신생아용품",
+    "육아정보",
+    "보통아빠",
+    "AgeSmart",
+    "아기열체크"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
+  "affiliate_channel": "naver_shopping_connect",
   "images": [
     {
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "1차 CTA(👉 링크) 아래 · '■ 이걸 고른 이유' 위 — 본문 [사진1] 자리"
+      "position": "1차 CTA(👉 링크) 아래 · '■ 새벽에 숫자 대신 색으로 보는 이유' 위 — 본문 [사진1] 자리"
     },
     {
       "order": 2,
-      "name": "naver_02_inside.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_inside.jpg",
-      "position": "'■ 스팀이 실제로 하는 일' 아래 · '■ 실사용에서 체감되는 차이' 위 — 본문 [사진2] 자리"
+      "name": "naver_02_agesmart.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_agesmart.jpg",
+      "position": "'■ 새벽에 숫자 대신 색으로 보는 이유' 본문 아래 · '■ 귀에 넣는 마지막 3초, 예열 팁과 ExacTemp' 위 — 본문 [사진2] 자리"
     },
     {
       "order": 3,
-      "name": "naver_03_panel.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_panel.jpg",
+      "name": "naver_03_case.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_case.jpg",
       "position": "'■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — 본문 [사진3] 자리"
     }
   ],
   "offer": {
     "platform": "naver_shopping_connect",
-    "product": "LG 스타일러 AI 오브제컬렉션 (2026 NEW) 5벌, SC5MSR42S, 에센스 화이트 (네이버 쇼핑 커넥트에서 'LG 스타일러 AI 오브제컬렉션 5벌' 또는 'LG 스타일러 SC5MSR42S' naver.me 링크 발급 대상)",
+    "affiliate_channel": "naver_shopping_connect",
+    "product": "브라운 써모스캔 7 귀적외선 체온계 IRT6520 (브라운 헬스케어 코리아 정품, 국내 A/S·KC 인증 MSIP-REI-PCE-NT3160) — 네이버 쇼핑 커넥트에서 '브라운 체온계 IRT6520' 또는 '브라운 써모스캔 IRT6520' naver.me 링크 발급 대상",
     "product_id": "",
-    "price_text": "12월 19일 기준 온라인 최저 1,282,720원(에누리·다나와, 201몰) · LG 공식몰 1,450,000원(할인 전 기준가 1,590,000원, 최대혜택가 1,348,500원). LG 공식몰 평점 5.0(리뷰 103건) · 다나와 평점 4.9(리뷰 108건). 가격 갱신 2026-12-19.",
+    "price_text": "12월 19일 기준 에누리 최저 143,340원(배송비 3,000원 별도, SSG.COM; 삼성카드 결제 시 136,173원) · 배송비 포함 최저 145,000원(패션플러스, 무료배송) · 다나와 최저 143,340원(3몰) · 일부 판매처는 172,400원까지 차이(판매처명은 본문에 기재하지 않음). 11월 28일 네이버 가격비교 최저가 119,000원이었음. 브라운 헬스케어 공식몰(네이버 브랜드스토어) 상단 목록에는 IRT6520이 없고 IRT6525KO 104,000원·IRT6510 89,000원·IRT6030 79,000원(각 배송비 3,000원). 가격 갱신 2026-12-19.",
     "short_url": "",
     "naver_connect_preferred": true,
-    "muse_note": "본문은 쇼핑커넥트 기준으로만 작성되어 있습니다(타사 제휴 표현·링크 0건). brandconnect.naver.com/1018361254596512/affiliate/products에서 'LG 스타일러 AI 오브제컬렉션 5벌' 또는 'LG 스타일러 SC5MSR42S'를 검색해 naver.me 링크를 발급한 뒤, 본문 두 곳의 [네이버 쇼핑커넥트 링크 삽입] 자리에 넣으면 됩니다. 첫 줄 공정위 문구는 이미 '이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.'로 되어 있어 수정 불필요. [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣으세요(1: 공식몰 정면 컷, 2: 도어 오픈·옷걸이 5개 내부, 3: 터치 디스플레이 29분). 모델명이 정확히 일치하는 상품이 없으면 같은 모델(SC5MSR42S) 다른 판매처나 가장 비슷한 LG 스타일러 AI 오브제컬렉션 5벌 상품 링크로 넣어 주세요.",
-    "checked_at": "2026-12-19T07:20:00+09:00"
+    "muse_note": "본문은 쇼핑커넥트 기준으로만 작성되어 있습니다(타사 제휴 표현·링크 0건). brandconnect.naver.com/1018361254596512/affiliate/products에서 '브라운 체온계 IRT6520' 또는 '브라운 써모스캔 IRT6520'을 검색해 naver.me 링크를 발급한 뒤, 본문 두 곳의 [네이버 쇼핑커넥트 링크 삽입] 자리에 넣으면 됩니다. 첫 줄 공정위 문구는 이미 '이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.'로 되어 있어 수정 불필요. [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣으세요(1: IRT6520 정면 공식 컷, 2: AgeSmart 나이별 색 표시 인포그래픽, 3: 보호 케이스에 담긴 모습). 브랜드스토어 정품 상품 중 IRT6520이 검색되지 않으면 브랜드스토어에서 판매 중인 브라운 체온계(IRT6525KO 104,000원 등) 정품 링크나, 검색 결과에서 정품 셀러(수입총판 사이넥스·국내 A/S 표기)의 IRT6520 상품으로 넣어 주세요. 본문 '■ 같은 가격대에서 비교한다면'에 IRT6525KO·IRT6030과의 차이를 적어 두었으니 링크 상품명·가격이 다르면 그대로 확인해 주세요.",
+    "checked_at": "2026-12-19T19:20:00+09:00"
   },
   "tistory_note": {
-    "title": "아기 수면조끼 TOG 2.5와 1.0, 실내 21도면 어느 쪽일까",
-    "status": "draft_saved",
-    "category": "육아 실전템",
+    "title": "겨울철 아기 땀띠, 방 22도 맞춰도 올라오는 이유와 옷 겹침 기준",
+    "status": "draft_saved_2026-12-19T19:29:00+09:00",
+    "category": "아기 피부·보습",
     "adsense_mid_ad": true,
-    "ad_position": "본문 52.4% 지점 · '안에 입히는 옷과 겹쳐 입히기' H2 바로 위 · figure.ad-wp(PC 747083 / 모바일 747086)",
-    "internal_link": "https://mryokoy.tistory.com/90 아기 겨울 외출 옷 몇 겹? 기온별 기준과 목 뒤 체온 확인",
-    "note": "2026-12-19 07:24 임시저장 완료(발행 안 함). 100% 순수 정보글 2,874자(공백 포함)·2,194자(공백 제외), H2 8·표 1·사진 3·태그 10(아기수면조끼·수면조끼TOG·아기수면조끼추천·아기방온도·아기수면온도·신생아수면조끼·겨울아기수면·아기겨울옷·육아정보·아기잠옷). 제휴 링크·공정위 문구 0건. 공개 89편 유지, 임시저장 1편.",
-    "difference": "네이버는 LG 스타일러 AI 오브제컬렉션 5벌(SC5MSR42S) 쇼핑커넥트 제휴 리뷰 4,212자·사진 3장·해시태그 15개, 티스토리는 아기 수면조끼 TOG 2.5/1.0 순수 정보글 2,874자로 주제·구조·톤이 완전히 다름"
+    "ad_position": "본문 56.7% 지점 · '목욕 후 3분, 보습 순서만 바꿔도 달라집니다' H2 바로 위 · figure.ad-wp(PC 747083 / 모바일 747086)",
+    "internal_link": "https://mryokoy.tistory.com/95 아기 수면조끼 TOG 2.5와 1.0, 실내 21도면 어느 쪽일까",
+    "note": "2026-12-19 19:29 임시저장 완료(발행 안 함). 100% 순수 정보글 4,563자(공백 포함)·3,468자(공백 제외), H2 9·표 1·사진 3·태그 10(겨울아기땀띠·아기땀띠·땀띠원인·신생아땀띠·겨울땀띠·아기땀띠관리·아기방온도·속싸개·아기내복·아기피부). 제휴 링크·공정위 문구 0건. 브리프 추천 주제(겨울철 아기 방 적정 온도 22도·키워드 '겨울철 아기 방 온도 습도')가 11-25 공개 /22「겨울 신생아 방 온도·습도 기준표, 태열·건조 막는 난방법」과 오늘 아침 /95 TOG 글·/56 겨울 환기 글과 핵심 키워드가 겹쳐, 중복 차단 규칙에 따라 '겨울철 아기 땀띠'(방 22도에서도 땀띠·건조함이 생기는 이유와 측정 위치·옷 겹침·난방 후 습도 계산)로 각도를 좁혀 전환함. 공개 91편(12-19 14:19 /96 겨울 창문 결로 공개됨), 임시저장 1편. 댓글 22건 전수 확인, 미답변 0건.",
+    "difference": "네이버는 브라운 체온계 IRT6520 쇼핑커넥트 제휴 리뷰 4,129자·사진 3장·해시태그 15개(육아 실전템), 티스토리는 겨울철 아기 땀띠 순수 정보글 4,563자(아기 피부·보습)로 주제·구조·톤이 완전히 다름"
   }
 }
