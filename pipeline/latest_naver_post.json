@@ -1,28 +1,27 @@
 {
-  "updated_at": "2026-12-20T19:16:00+09:00",
+  "updated_at": "2026-12-21T07:12:00+09:00",
   "status": "ready_for_muse",
-  "post_id": "blog_post94_evening_reencle_gravityw",
-  "title": "린클 그래비티W 음식물처리기, 냄새 없이 22L 쓰는 이유",
-  "target_keyword": "린클 그래비티W 음식물처리기",
-  "category": "살림·생활 꿀템",
-  "char_count": 2360,
-  "format": "네이버 스마트에디터 ONE 아이캐칭 포맷 (2026-12-20 개편 · 인용구·구분선·형광펜·이모지·구어체 · 쇼핑커넥트 전용)",
+  "post_id": "blog_post95_morning_xiaomi_airpump2",
+  "title": "샤오미 에어펌프 2세대 MJCQB06QW, 겨울 타이어 공기압 2분 만에 해결",
+  "target_keyword": "샤오미 에어펌프 2세대",
+  "category": "신박한 발견템",
+  "char_count": 2120,
+  "format": "네이버 스마트에디터 ONE 아이캐칭 포맷 (2026-12-20 v2 개편 · 인용구·구분선·형광펜·이모지·구어체 · 쇼핑커넥트 전용)",
   "tags": [
-    "린클그래비티W",
-    "린클음식물처리기",
-    "RCGT500W",
-    "미생물음식물처리기",
-    "음식물처리기추천",
-    "대용량음식물처리기",
-    "주방가전추천",
-    "살림템",
-    "육아살림템",
-    "신혼가전",
-    "음식물쓰레기해결",
-    "린클프라임비교",
-    "음식물처리기보조금",
-    "주방인테리어",
-    "생활꿀템"
+    "샤오미에어펌프2세대",
+    "샤오미미지아에어펌프",
+    "MJCQB06QW",
+    "차량용공기주입기",
+    "타이어공기압",
+    "겨울타이어관리",
+    "무선에어펌프",
+    "전기자전거펌프",
+    "자동차필수템",
+    "트렁크상비템",
+    "차량용품추천",
+    "자전거공기주입기",
+    "생활꿀템",
+    "아빠필수템"
   ],
   "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
   "affiliate_channel": "naver_shopping_connect",
@@ -31,40 +30,37 @@
       "order": 1,
       "name": "naver_01_main.jpg",
       "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "1차 CTA(👉 링크) 아래 · '■ 손대지 않고 발만 대면 열리는 동선 차이' 위 — 본문 [사진1] 자리"
+      "position": "1차 CTA 아래 · '카센터 안 가고 주차장에서 2분 만에 끝나는 편리함' 위 — 본문 [사진1] 자리"
     },
     {
       "order": 2,
-      "name": "naver_02_white.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_white.jpg",
-      "position": "'■ 95W 저전력과 24dB 저소음, 24시간 켜둬도 부담 적은 구조' 아래 · '■ 22L 대용량과 스마트폰 앱 연동까지 챙긴 관리 편의성' 위 — 본문 [사진2] 자리"
+      "name": "naver_02_spec.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_spec.jpg",
+      "position": "아빠 실사용 팁 인용구 아래 · '차·자전거·전기자전거·농구공까지 하나로 다 쓰는 이유' 위 — 본문 [사진2] 자리"
     },
     {
       "order": 3,
-      "name": "naver_03_lineup.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_lineup.jpg",
-      "position": "'■ 아쉬운 점' 아래 · '■ 같은 가격대에서 비교한다면' 위 — 본문 [사진3] 자리"
+      "name": "naver_03_use.jpg",
+      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_use.jpg",
+      "position": "'차·자전거·전기자전거·농구공까지 하나로 다 쓰는 이유' 아래 · '쓰면서 솔직히 느낀 아쉬운 점' 위 — 본문 [사진3] 자리"
     }
   ],
   "offer": {
     "platform": "naver_shopping_connect",
     "affiliate_channel": "naver_shopping_connect",
-    "product": "린클 그래비티W 와이파이 음식물처리기 RC-GT500W (22L, 미생물 발효 소멸식, KC 안전인증 HU10379-20055A) — 네이버 쇼핑 커넥트에서 '린클 그래비티W' 또는 '린클 음식물처리기 RC-GT500W' naver.me 링크 발급 대상",
+    "product": "샤오미 미지아 휴대용 전동 에어펌프 2세대 MJCQB06QW — 네이버 쇼핑 커넥트에서 '샤오미 에어펌프 2세대' 또는 'MJCQB06QW' naver.me 링크 발급 대상",
     "product_id": "",
-    "price_text": "12월 20일 기준 네이버 공식 스토어 808,000원(정가 1,300,000원 대비 37~38% 할인, 평점 4.9·리뷰 12,061개). 비교: 린클 프라임300 588,000원대 / 미닉스 더 플렌더 PRO MNFD-120G 389,000원대. 가격 갱신 2026-12-20.",
+    "price_text": "다나와·오픈마켓 기준 42,590원~43,800원대(국내 정발 기준). 비교: 샤오미 1S 구형(속도 25% 느림·퀵 커넥트 미포함), 일반 유선 시거잭 펌프(2~3만 원대). 가격 갱신 2026-12-21.",
     "short_url": "",
     "naver_connect_preferred": true,
-    "muse_note": "새 인용구 박스 + 이모지 포맷입니다! 주의사항 2가지를 꼭 지켜주세요: (1) 본문에 있는 이모지(😅, 📌, ✔️, 🦶, 👍, ⚡, 🤫, 🏡, ✨, 💬, 💡)와 'ㅎㅎ' 같은 감성 표현을 절대 빼지 말고 원문 그대로 유지해 주세요. (2) [인용구 - 소제목 박스]와 [인용구 - 박스형], [인용구 - 따옴표]는 텍스트로 남기지 말고 반드시 네이버 스마트에디터 ONE의 '인용구' 서식(박스형/라인형)으로 감싸고, [구분선]과 [형광펜: 노랑]도 에디터 버튼으로 적용해 주세요. [네이버 쇼핑커넥트 링크 삽입] 2곳에는 brandconnect.naver.com/1018361254596512/affiliate/products에서 '린클 그래비티W' naver.me 링크를 발급해 넣고, [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣어 주세요.",
-    "checked_at": "2026-12-20T19:15:00+09:00"
+    "muse_note": "v2 인용구 박스 + 이모지 포맷입니다! 주의사항 2가지: (1) 본문의 이모지(😅, 📌, ✔️, 🚗, 👍, ⚡, 🏀, 💡, ✨, 🤫, 🔍, 💬)와 'ㅎㅎ'를 절대 누락하지 말고 원문 그대로 유지하세요. (2) [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑]은 스마트에디터 ONE 서식 버튼으로 적용해 주세요. [네이버 쇼핑커넥트 링크 삽입] 2곳에는 brandconnect.naver.com/1018361254596512/affiliate/products에서 '샤오미 에어펌프 2세대 MJCQB06QW' naver.me 링크를 발급해 넣고, [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣어 주세요.",
+    "checked_at": "2026-12-21T07:12:00+09:00"
   },
   "tistory_note": {
-    "title": "아기 젖병 열탕 소독 시간, 소재별 30초부터 5분까지 다릅니다",
-    "status": "draft_saved_2026-12-20T19:26:00+09:00",
-    "category": "육아 실전템",
-    "adsense_mid_ad": true,
-    "ad_position": "본문 59.0% 지점 · '냄비 열탕 소독 순서, 불 끄고 담그는 이유' H2 바로 위 · figure.ad-wp(PC 747083 / 모바일 747086)",
-    "internal_link": "https://mryokoy.tistory.com/97 겨울철 아기 땀띠, 방 22도 맞춰도 올라오는 이유와 옷 겹침 기준",
-    "note": "2026-12-20 19:26 임시저장 완료(발행 안 함). 100% 순수 정보글 3,501자(공백 포함)·2,693자(공백 제외), H2 7·표 2·사진 2·태그 10. 제휴 링크·공정위 문구 0건. 댓글 22건 전수 확인, 미답변 0건.",
-    "difference": "네이버는 린클 그래비티W 음식물처리기 쇼핑커넥트 제휴 리뷰 2,360자·사진 3장·해시태그 15개(살림·생활 꿀템), 티스토리는 아기 젖병 열탕 소독 시간 순수 정보글 3,501자(육아 실전템)로 주제·구조·톤이 완전히 다름"
+    "title": "세탁기 겨울철 배수호스 얼었을 때, 뜨거운 물 붓기 전에 볼 3가지",
+    "status": "pending_morning_draft",
+    "category": "살림·가전·집관리",
+    "internal_link": "https://mryokoy.tistory.com/93 수도계량기 동파 예방, 영하 5도 전에 계량기함 채우는 법",
+    "note": "2026-12-21 아침 티스토리 순수 정보글(v2 스타일) 임시저장 진행 중"
   }
 }
