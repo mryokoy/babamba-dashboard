@@ -1,69 +1,24 @@
 {
-  "updated_at": "2026-12-21T19:30:00+09:00",
-  "status": "ready_for_muse",
-  "post_id": "blog_post96_evening_lumena_h3x",
-  "title": "루메나 듀얼 무선 가습기 H3 X, 침실·책상 위 건조함 잡은 이유",
-  "target_keyword": "루메나 듀얼 무선 가습기 H3 X",
-  "category": "살림·생활 꿀템",
-  "char_count": 1590,
-  "format": "네이버 스마트에디터 ONE 아이캐칭 포맷 (2026-12-20 v2 개편 · 인용구·구분선·형광펜·이모지·구어체 · 쇼핑커넥트 전용)",
-  "tags": [
-    "루메나가습기",
-    "루메나H3X",
-    "무선미니가습기",
-    "탁상용가습기",
-    "사무실가습기",
-    "침실가습기",
-    "듀얼가습기",
-    "미니가습기추천",
-    "겨울가습기",
-    "건조함해결",
-    "아기방가습기",
-    "책상필수템",
-    "자취필수템",
-    "집들이선물추천"
-  ],
-  "content_raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt",
-  "affiliate_channel": "naver_shopping_connect",
+  "updated_at": "2026-12-22 07:20 KST",
+  "slot": "morning",
+  "title": "유팡 플러스 LED UP911 젖병소독기, 살림이 편해진 3가지 이유",
+  "category": "👶 육아·아기 돌봄",
+  "target_keyword": "유팡 UP911 젖병소독기",
+  "recommended_publish_time": "08:17",
+  "format_version": "v2_quote_emoji",
   "images": [
-    {
-      "order": 1,
-      "name": "naver_01_main.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_01_main.jpg",
-      "position": "1차 CTA 아래 · '코드 선 없이 침실·책상 어디든 바로 옮기는 700ml 무선 자유' 위 — 본문 [사진1] 자리"
-    },
-    {
-      "order": 2,
-      "name": "naver_02_spec.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_02_spec.jpg",
-      "position": "'코드 선 없이 침실·책상 어디든 바로 옮기는 700ml 무선 자유' 아래 · '듀얼 노즐로 확 뿜어주는 160cc 가습량과 조용한 밤' 위 — 본문 [사진2] 자리"
-    },
-    {
-      "order": 3,
-      "name": "naver_03_use.jpg",
-      "raw_url": "https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/images/naver_03_use.jpg",
-      "position": "현실 아빠 실사용 팁 인용구 아래 · '쓰면서 솔직히 느낀 아쉬운 점과 다른 제품과 비교' 위 — 본문 [사진3] 자리"
-    }
+    "pipeline/images/naver_01_main.jpg",
+    "pipeline/images/naver_02_spec.jpg",
+    "pipeline/images/naver_03_use.jpg"
   ],
+  "post_file": "pipeline/naver_post.txt",
   "offer": {
-    "platform": "naver_shopping_connect",
-    "affiliate_channel": "naver_shopping_connect",
-    "product": "루메나 듀얼 무선 미니가습기 H3 X — 네이버 쇼핑 커넥트에서 '루메나 듀얼 무선 미니가습기 H3 X' naver.me 링크 발급 대상",
-    "product_id": "9160115488",
-    "price_text": "루메나 공식 네이버 브랜드스토어 정가 39,900원(무료배송 · 평점 4.83 / 리뷰 19,160건 · 수조 700ml / 4000mAh / 최대 12시간 / 160cc / 30dB). 가격 갱신 2026-12-21.",
-    "short_url": "",
+    "product_name": "유팡 플러스 시그니처 LED 젖병소독기 UP911",
     "naver_connect_preferred": true,
-    "muse_note": "v2 인용구 박스 + 이모지 포맷입니다! 주의사항 2가지: (1) 본문의 이모지(😅, 📌, ✔️, 💧, 👍, ⚡, 💡, ✨, 🤫, 👏, 💬)와 'ㅎㅎ'를 절대 누락하지 말고 원문 그대로 유지하세요. (2) [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑]은 스마트에디터 ONE 서식 버튼으로 적용해 주세요. [네이버 쇼핑커넥트 링크 삽입] 2곳에는 brandconnect.naver.com/1018361254596512/affiliate/products에서 '루메나 듀얼 무선 미니가습기 H3 X' naver.me 링크를 발급해 넣고, [사진1]~[사진3] 자리에 사진 3장을 순서대로 넣어 주세요.",
-    "checked_at": "2026-12-21T19:30:00+09:00"
+    "link_platform": "naver_shopping_connect",
+    "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
+    "search_keyword": "유팡 UP911",
+    "note": "본문 전체가 네이버 쇼핑 커넥트 전용(쿠팡·와우·로켓배송 표현 0건)으로 작성되었습니다. brandconnect.naver.com에서 naver.me 링크를 발급해 두 곳의 안내 줄을 교체해 주세요."
   },
-  "tistory_note": {
-    "title": "겨울철 남자 두피 각질 줄이는 샴푸 온도와 드라이 기준",
-    "status": "draft_saved_2026-12-21T19:41:00+09:00",
-    "category": "아빠 그루밍·건강",
-    "adsense_mid_ad": true,
-    "ad_position": "본문 55.6% 지점 · '💨 드라이기는…' H2 바로 위 · figure.ad-wp(PC 747083 / 모바일 747086)",
-    "internal_link": "https://mryokoy.tistory.com/99 겨울 손등 갈라짐 글",
-    "note": "2026-12-21 19:41 임시저장 완료(발행 안 함). v2 구어체·이모지·인용구 스타일 적용 100% 순수 정보글 3,087자(공백 포함)·2,351자(공백 제외), H2 6·표 7행·인용구 2·사진 2·태그 10. 제휴 링크·공정위 문구 0건. 댓글 22건 전수 확인, 미답변 0건.",
-    "difference": "네이버는 루메나 듀얼 무선 가습기 H3 X 쇼핑커넥트 제휴 리뷰 1,590자·사진 3장·해시태그 14개(살림·생활 꿀템), 티스토리는 겨울철 남자 두피 각질 샴푸 온도·드라이 기준 순수 정보글 3,087자(아빠 그루밍·건강)로 주제·구조·톤이 완전히 다름"
-  }
+  "muse_note": "1) 본문 모든 이모지(😅📌✨👍⏱️💡🏠🤔✔️😊)를 절대 누락하지 말고 원문 그대로 유지해 주세요. 2) [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표] 표시 구간에는 네이버 스마트에디터 ONE 인용구 서식을 적용하고, [구분선]과 [형광펜: 노랑]도 반영해 주세요. 3) 카테고리는 새 4개 대분류 '👶 육아·아기 돌봄'으로 지정해 임시저장만 해 주세요(발행 금지)."
 }
