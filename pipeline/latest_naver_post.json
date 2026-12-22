@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 06:21 KST",
-  "slot": "evening",
-  "title": "브라운 시리즈9 PRO+ 울트라씬 9667cc, 아침 면도 시간이 줄어든 3가지 이유",
-  "category": "🧴 아빠 그루밍·뷰티",
-  "target_keyword": "브라운 시리즈9 PRO+ 울트라씬 9667cc",
-  "recommended_publish_time": "20:14",
+  "updated_at": "2026-12-23 07:10 KST",
+  "slot": "morning",
+  "title": "신일전자 욕실 온풍기 SEH-PT8160, 겨울 샤워가 편해진 이유",
+  "category": "🏠 살림·가전·생활템",
+  "target_keyword": "신일전자 욕실 온풍기 SEH-PT8160",
+  "recommended_publish_time": "08:13",
   "format_version": "v2_quote_emoji",
   "images": [
     "pipeline/images/naver_01_main.jpg",
@@ -13,23 +13,17 @@
   ],
   "post_file": "pipeline/naver_post.txt",
   "offer": {
-    "product_name": "브라운 전기면도기 시리즈9 PRO+ 울트라씬 9667cc (실버, 세척·충전 스테이션 포함, 2025.07 출시)",
-    "naver_connect_preferred": true,
+    "product_name": "신일전자 욕실 온풍기 SEH-PT8160 (1500W, PTC, IPX4, 2025.10 등록 현행 모델)",
     "link_platform": "naver_shopping_connect",
+    "naver_connect_preferred": true,
     "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "브라운 시리즈9 울트라씬 9667cc",
-    "note": "구형 9567cc(2023.08) 대신 현행 최신 96xx 세대(9667cc, 2025.07 출시)로 교체 완료. 본문 전체 네이버 쇼핑 커넥트 전용."
+    "search_keyword": "신일전자 SEH-PT8160",
+    "note": "다나와(2026.12.22 갱신)·쿠팡·11번가·SSG 실판매 확인 현행 모델(KC R-R-6SI-SEH-PT8160 / HU07049-25217). 본문 전체 네이버 쇼핑 커넥트 전용."
   },
+  "muse_note": "이모지(😅✨📌👉👍⚡💡✔️😊) 절대 누락하지 말고 원문 그대로 유지! 모든 [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 그대로 적용하세요. 카테고리는 '🏠 살림·가전·생활템'으로 임시저장만(발행 금지). 링크 자리에는 '신일전자 SEH-PT8160' 검색 후 naver.me 단축 링크를 넣어 주세요.",
   "tistory_note": {
-    "saved_at": "2026-12-22 19:32 KST",
-    "title": "생후 2개월 예방접종 전후 주의사항과 병원 가야 할 열 기준",
-    "category": "육아·아기 돌봄",
-    "target_keyword": "생후 2개월 예방접종 주의사항",
-    "recommended_publish_time": "19:52",
-    "chars_with_spaces": 3385,
-    "adsense_mid_ad": "삽입 완료 (본문 59.2% 지점)",
-    "internal_link": "https://mryokoy.tistory.com/40",
-    "comments_unanswered": 0
-  },
-  "muse_note": "1) 본문 모든 이모지(😅ㅠㅠ✨📌✔️👍⏱️🚿💡🧼⚡🤔😊)를 절대 누락하지 말고 원문 그대로 유지해 주세요. 2) [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표] 표시 구간에는 네이버 스마트에디터 ONE 인용구 서식을 적용하고, [구분선]과 [형광펜: 노랑]도 반영해 주세요. 3) 카테고리는 새 4개 대분류 '🧴 아빠 그루밍·뷰티'로 지정해 임시저장만 해 주세요(발행 금지)."
+    "saved_at": "진행 중",
+    "category": "아빠 그루밍·건강",
+    "title": "겨울철 입술 트고 갈라질 때 립밤 고르는 성분과 3분 보습 기준"
+  }
 }
