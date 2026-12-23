@@ -1,35 +1,37 @@
 {
-  "updated_at": "2026-12-23 19:13 KST",
-  "slot": "evening",
-  "title": "페페 펫드라이룸 DR-100PRO, 소형견 목욕이 편해진 이유",
-  "category": "🚗 자동차·반려견·일상",
-  "target_keyword": "페페 펫드라이룸 DR-100PRO",
-  "recommended_publish_time": "20:17",
-  "format_version": "v2_quote_emoji",
-  "images": [
-    "pipeline/images/naver_01_dog.jpg",
-    "pipeline/images/naver_02_display.jpg",
-    "pipeline/images/naver_03_door.jpg"
-  ],
-  "post_file": "pipeline/naver_post.txt",
-  "offer": {
-    "product_name": "페페 펫드라이룸 DR-100PRO (소형견·고양이 11kg 이하, 960W PTC, 현행 판매 모델)",
-    "link_platform": "naver_shopping_connect",
-    "naver_connect_preferred": true,
-    "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "페페 펫드라이룸 DR-100PRO",
-    "note": "공식몰(pepemall.co.kr)·네이버 브랜드스토어(5275088740, 리뷰 2,420건 ★4.86)·다나와 현행 판매 확인(구형 DR-100 단종). 본문 전체 네이버 쇼핑 커넥트 전용(쿠팡·로켓배송 표현 0건)."
+  "updated_at": "2026-12-24 07:28 KST",
+  "slot": "morning",
+  "naver": {
+    "category": "👶 육아·아기 돌봄",
+    "title": "베이비브레짜 BRZFRP-2A, 새벽 수유 13초 컷 이유",
+    "target_keyword": "베이비브레짜 BRZFRP-2A",
+    "format": "v2_quote_emoji",
+    "recommended_publish_at": "2026-12-24 08:19 KST",
+    "product": {
+      "name": "베이비브레짜 포뮬러 프로 어드밴스드 화이트 BRZFRP-2A",
+      "search_keyword": "베이비브레짜 분유제조기 BRZFRP-2A",
+      "model_code": "BRZFRP-2A",
+      "kc_cert": "HU072544-19002A / R-R-IVG-FRP0046",
+      "verified_sources": "공식몰(babybrezza.kr 329,000원)·네이버(키디키디 329,000원)·한국소비자원 비교공감 제2024-17호(2024-10-15) 시험 모델명 일치 확인",
+      "note": "블랙 BRZFRP-1A / 화이트 BRZFRP-2A / 차콜 BRZFRP-3A / 오트밀(공식몰 한정) BRZFRP-4A. 쿠팡·로켓배송 문구 0건, 네이버 쇼핑 커넥트 전용."
+    },
+    "offer": {
+      "platform": "naver_shopping_connect",
+      "naver_connect_preferred": true,
+      "link_guide": "brandconnect.naver.com/1018361254596512/affiliate/products 에서 BRZFRP-2A 검색 후 naver.me 링크 발급 삽입"
+    },
+    "images": [
+      "pipeline/images/naver_01_main.jpg",
+      "pipeline/images/naver_02_detail.jpg",
+      "pipeline/images/naver_03_use.jpg"
+    ],
+    "muse_note": "이모지(😅📌👉✨📊👍💡😊✔️) 원문 그대로 유지하고, [인용구 - 박스형]·[인용구 - 소제목 박스]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 적용해 임시저장만 해 주세요(발행 금지)."
   },
-  "muse_note": "이모지(😅🐶📌✔️👉👀✨🐾👍💡⚡🤔📊😊) 절대 누락하지 말고 원문 그대로 유지! 모든 [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 그대로 적용하세요. 카테고리는 '🚗 자동차·반려견·일상'으로 임시저장만(발행 금지). 링크 자리에는 '페페 펫드라이룸 DR-100PRO' 검색 후 naver.me 단축 링크를 넣어 주세요.",
   "tistory_note": {
-    "saved_at": "2026-12-23 19:20 KST",
-    "category": "살림·가전·집관리",
-    "title": "다운 패딩 세탁법, 중성세제와 건조기 테니스공 3개 살리는 순서",
-    "target_keyword": "다운 패딩 세탁법 테니스공",
-    "recommended_publish_time": "19:54",
-    "chars_with_spaces": 3079,
-    "adsense_mid_ad": "54.7% 지점 1곳 삽입 완료",
-    "internal_link": "https://mryokoy.tistory.com/101",
-    "unanswered_comments_replied": 0
+    "status": "in_progress",
+    "category": "육아·아기 돌봄",
+    "title": "신생아 코막힘, 식염수 1~2방울과 코뻥·습도 50~60% 기준",
+    "target_keyword": "신생아 코막힘 식염수 코뻥 습도",
+    "recommended_publish_at": "2026-12-24 08:52 KST"
   }
 }
