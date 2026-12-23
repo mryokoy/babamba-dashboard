@@ -1,35 +1,31 @@
 {
-  "updated_at": "2026-12-23 07:10 KST",
-  "slot": "morning",
-  "title": "신일전자 욕실 온풍기 SEH-PT8160, 겨울 샤워가 편해진 이유",
-  "category": "🏠 살림·가전·생활템",
-  "target_keyword": "신일전자 욕실 온풍기 SEH-PT8160",
-  "recommended_publish_time": "08:13",
+  "updated_at": "2026-12-23 19:13 KST",
+  "slot": "evening",
+  "title": "페페 펫드라이룸 DR-100PRO, 소형견 목욕이 편해진 이유",
+  "category": "🚗 자동차·반려견·일상",
+  "target_keyword": "페페 펫드라이룸 DR-100PRO",
+  "recommended_publish_time": "20:17",
   "format_version": "v2_quote_emoji",
   "images": [
-    "pipeline/images/naver_01_main.jpg",
-    "pipeline/images/naver_02_spec.jpg",
-    "pipeline/images/naver_03_use.jpg"
+    "pipeline/images/naver_01_dog.jpg",
+    "pipeline/images/naver_02_display.jpg",
+    "pipeline/images/naver_03_door.jpg"
   ],
   "post_file": "pipeline/naver_post.txt",
   "offer": {
-    "product_name": "신일전자 욕실 온풍기 SEH-PT8160 (1500W, PTC, IPX4, 2025.10 등록 현행 모델)",
+    "product_name": "페페 펫드라이룸 DR-100PRO (소형견·고양이 11kg 이하, 960W PTC, 현행 판매 모델)",
     "link_platform": "naver_shopping_connect",
     "naver_connect_preferred": true,
     "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "신일전자 SEH-PT8160",
-    "note": "다나와(2026.12.22 갱신)·쿠팡·11번가·SSG 실판매 확인 현행 모델(KC R-R-6SI-SEH-PT8160 / HU07049-25217). 본문 전체 네이버 쇼핑 커넥트 전용."
+    "search_keyword": "페페 펫드라이룸 DR-100PRO",
+    "note": "공식몰(pepemall.co.kr)·네이버 브랜드스토어(5275088740, 리뷰 2,420건 ★4.86)·다나와 현행 판매 확인(구형 DR-100 단종). 본문 전체 네이버 쇼핑 커넥트 전용(쿠팡·로켓배송 표현 0건)."
   },
-  "muse_note": "이모지(😅✨📌👉👍⚡💡✔️😊) 절대 누락하지 말고 원문 그대로 유지! 모든 [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 그대로 적용하세요. 카테고리는 '🏠 살림·가전·생활템'으로 임시저장만(발행 금지). 링크 자리에는 '신일전자 SEH-PT8160' 검색 후 naver.me 단축 링크를 넣어 주세요.",
+  "muse_note": "이모지(😅🐶📌✔️👉👀✨🐾👍💡⚡🤔📊😊) 절대 누락하지 말고 원문 그대로 유지! 모든 [인용구 - 소제목 박스]·[인용구 - 박스형]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 그대로 적용하세요. 카테고리는 '🚗 자동차·반려견·일상'으로 임시저장만(발행 금지). 링크 자리에는 '페페 펫드라이룸 DR-100PRO' 검색 후 naver.me 단축 링크를 넣어 주세요.",
   "tistory_note": {
-    "saved_at": "2026-12-23 07:19 KST",
-    "category": "아빠 그루밍·건강",
-    "title": "겨울철 입술 트고 갈라질 때 립밤 고르는 성분과 3분 보습 기준",
-    "target_keyword": "겨울철 입술 갈라짐 립밤 성분",
-    "recommended_publish_time": "08:47",
-    "chars_with_spaces": 3098,
-    "adsense_mid_ad": "58.7% 지점 1곳 삽입 완료",
-    "internal_link": "https://mryokoy.tistory.com/99",
-    "unanswered_comments_replied": 1
+    "status": "in_progress",
+    "category": "살림·가전·집관리",
+    "title": "다운 패딩 세탁법, 중성세제와 건조기 테니스공 3개 살리는 순서",
+    "target_keyword": "다운 패딩 세탁법 테니스공",
+    "recommended_publish_time": "19:54"
   }
 }
