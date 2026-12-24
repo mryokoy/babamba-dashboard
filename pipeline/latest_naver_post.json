@@ -1,32 +1,30 @@
 {
-  "updated_at": "2026-12-24 16:48 KST",
-  "slot": "travel_connect_special",
+  "updated_at": "2026-12-24 19:35 KST",
+  "slot": "evening",
   "naver": {
-    "category": "여행·숙소·나들이",
-    "category_action": "네이버 블로그 관리자에서 '여행·숙소·나들이' 5번째 카테고리 신규 추가 후 지정",
-    "title": "인천 파라다이스시티 아기랑 겨울 호캉스, 객실·대여용품·수영장 선택 기준",
-    "target_keyword": "인천 파라다이스시티 아기랑 호캉스",
+    "category": "육아·아기 돌봄",
+    "title": "브라운 체온계 IRT6525KO, 밤에 불 안 켜고 재는 야간모드",
+    "target_keyword": "브라운 체온계 IRT6525KO",
     "format": "v2_quote_emoji",
-    "recommended_publish_at": "2026-12-24 19:54 KST",
+    "recommended_publish_at": "2026-12-24 20:14 KST",
     "product": {
-      "name": "파라다이스시티 (호텔 파라다이스)",
-      "search_keyword": "파라다이스시티",
-      "address": "인천 영종구 영종해안남로321번길 186",
-      "verified_sources": "파라다이스시티 공식 홈페이지(p-city.com) 객실/부대시설/공식 사진 및 2026-12 네이버 브랜드커넥트 도움말(국내호텔 수수료 4%) 확인",
-      "note": "공식 홈페이지 사진 3장(외관·풀, 디럭스 객실, 라운지·다이닝) 교체 완료. 쿠팡·로켓배송 문구 0건, #내돈내산 태그 절대 금지."
+      "name": "브라운 써모스캔 귀적외선체온계 IRT6525KO (ThermoScan 7+)",
+      "search_keyword": "브라운 체온계 IRT6525KO",
+      "price_note": "브라운 헬스케어 네이버 공식몰 104,000원 (배송비 3,000원, 2026-12-24 확인, 평점 4.9 / 리뷰 20,627건)",
+      "verified_sources": "브라운 헬스케어 공식몰(brand.naver.com/braunhealthcare/products/11314499777), 공식 매뉴얼(24APR25 PDF) 현행 모델 확인. 구형 IRT6520과 구분.",
+      "note": "공식 제품 사진 3장(히어로·정면·야간모드 LED) 적용. 쿠팡·로켓배송·와우회원 문구 0건."
     },
     "offer": {
-      "platform": "naver_travel_connect",
-      "commission_rate": "국내호텔 4% (2026-12 공식 기준, 24시간 내 예약·투숙 완료 정산)",
+      "platform": "naver_shopping_connect",
       "naver_connect_preferred": true,
-      "disclosure_exact": "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다.",
-      "link_guide": "brandconnect.naver.com/1018361254596512 여행 커넥트 > 네이버 호텔에서 '파라다이스시티' 검색 후 naver.me 링크 발급해 본문 2곳에 삽입"
+      "disclosure_exact": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+      "link_guide": "brandconnect.naver.com/1018361254596512/affiliate/products 에서 '브라운 체온계 IRT6525KO' 검색 후 naver.me 링크 발급해 본문 2곳에 삽입"
     },
     "images": [
-      "pipeline/images/pcity_1_exterior_pool.jpg",
-      "pipeline/images/pcity_2_room.jpg",
-      "pipeline/images/pcity_3_lounge.jpg"
+      "pipeline/images/braun_irt6525ko_1.jpg",
+      "pipeline/images/braun_irt6525ko_2.jpg",
+      "pipeline/images/braun_irt6525ko_3.jpg"
     ],
-    "muse_note": "이모지(😅📌👉✅✔️) 원문 그대로 유지하고 [인용구 - 박스형]·[인용구 - 소제목 박스]·[인용구 - 따옴표]·[구분선]·[형광펜: 노랑] 서식을 스마트에디터 ONE에 적용해 임시저장만 해 주세요(발행 금지). #내돈내산 태그 절대 금지. 공식 대가성 문구는 본문 맨 위 원문 그대로 유지."
+    "muse_note": "이모지(😅📌✔️🌙🎨👍👉🌡️💡⚖️💬✨)를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목에 스마트에디터 ONE [인용구 - 소제목 박스], 요약·비교에 [인용구 - 박스형], 팁에 [인용구 - 따옴표], 전환마다 [구분선], 핵심 수치에 [형광펜: 노랑] 서식을 적용하고 임시저장만 해 주세요(발행 금지)."
   }
 }
