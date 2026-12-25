@@ -41,6 +41,12 @@
 - **최신 네이버 원고 JSON**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/latest_naver_post.json`
 - **최신 네이버 원고 텍스트**: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/naver_post.txt`
 
+### 📌 별도 인계 원고 — 툴디 서포터즈 15기 홍보글 (2026-12-25, 일회성)
+정규 슬롯 원고(`naver_post.txt`·`latest_naver_post.json`)와 별개로, 툴디 서포터즈 15기 지원 가산점 항목②용 네이버 블로그 홍보글입니다. **임시저장까지만**(발행 금지).
+- 안내·원고 전문: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/tooldi_15_promo_naver.md`
+- 복붙용 본문: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/tooldi_15_promo_naver_plain.txt`
+- 메타 JSON: `https://raw.githubusercontent.com/mryokoy/babamba-dashboard/main/pipeline/tooldi_15_promo_naver.json`
+
 ### 🖼️ 현재 게시분 사진 3장 (2026-12-20 07:35 등록분 · 필립스 i9000 프레스티지 XP9205/30)
 파일명은 `latest_naver_post.json`의 `images` 배열과 항상 같아야 합니다. 원고가 바뀌면 아래 목록도 함께 바뀝니다.
 

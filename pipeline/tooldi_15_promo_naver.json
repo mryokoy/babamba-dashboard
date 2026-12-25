@@ -1,0 +1,40 @@
+{
+  "updated_at": "2026-12-25T16:35:00+09:00",
+  "status": "ready_for_naver",
+  "post_id": "tooldi_15_promo_naver",
+  "purpose": "툴디 서포터즈 15기 지원 가산점 항목② — 네이버 블로그 홍보글 (지원 분야: 포스팅)",
+  "slot": "extra",
+  "category": "자동차·반려견·일상",
+  "category_note": "기존 5개 카테고리 중 가장 자연스러운 곳. 관리자에서 '디지털·일상·리뷰' 신설 시 그쪽 권장",
+  "title": "툴디 서포터즈 15기 모집, 썸네일 고민 끝내고 Pro 구독권도 받는 법",
+  "target_keyword": "툴디 서포터즈 15기 모집",
+  "search_keyword": "툴디 서포터즈 15기 모집",
+  "char_count": 2357,
+  "tags": [
+    "툴디서포터즈15기",
+    "툴디서포터즈",
+    "툴디",
+    "tooldi",
+    "온라인서포터즈",
+    "블로그서포터즈",
+    "서포터즈모집",
+    "대외활동추천",
+    "직장인대외활동",
+    "디자인툴추천"
+  ],
+  "images": [],
+  "offer": {
+    "channel": "none",
+    "disclosure_line": null,
+    "is_paid_promotion": false,
+    "note": "협찬·제휴 아님 — 공정위 대가성 문구·쿠팡/쇼핑커넥트 링크 없음"
+  },
+  "links": {
+    "linkareer": "https://linkareer.com/activity/373426",
+    "google_form": "https://forms.gle/p2Er7iSx63SngpKX8",
+    "official_site": "https://www.tooldi.com"
+  },
+  "source_file": "pipeline/tooldi_15_promo_naver_plain.txt",
+  "guide_file": "pipeline/tooldi_15_promo_naver.md",
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE [인용구 - 소제목 박스], '✨ 이런 분께 잘 맞아요'는 [인용구 - 박스형], '💡 썸네일 팁'은 [인용구 - 따옴표], 전환부마다 [구분선], 핵심 2곳(1/15 15:00 밋업, 3.3% 원천징수)은 [형광펜: 노랑]을 적용하세요. 요약 표는 스마트에디터 [표] 기능으로 2열×9행(첫 행 머리글)을 만들어 셀에 그대로 입력하세요. 제휴 링크·공정위 문구는 없습니다. 태그 10개 등록 후 '임시저장'(발행 금지)하고, 게시물 URL을 회신해 주세요."
+}
