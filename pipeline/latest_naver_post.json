@@ -1,41 +1,48 @@
 {
-  "date": "2026-12-25",
-  "slot": "evening",
-  "recommended_publish_at": "2026-12-25 20:17 KST",
-  "category": "아빠 그루밍·뷰티",
-  "title": "JMW THE NEW MG1800, 410g인데 미용실 바람 나오는 이유",
-  "target_keyword": "JMW THE NEW MG1800",
-  "search_keyword": "JMW THE NEW MG1800 PLUS",
+  "updated_at": "2026-12-26 07:20 KST",
+  "slot": "morning",
+  "platform": "naver_blog",
+  "blog_id": "mryokoy",
+  "format_version": "v2_blockquote_emoji",
+  "title": "노시부 프로 콧물흡입기, 새벽에 수동 코뻥 포기하고 정착하는 이유",
+  "category": "육아·아기 돌봄",
+  "target_keyword": "노시부 프로 전동식 의료용 콧물흡입기",
+  "search_keyword": "노시부 프로 전동식 의료용 콧물흡입기",
+  "recommended_publish_at": "2026-12-26 08:19 KST",
   "product": {
-    "name": "JMW THE NEW MG1800 PLUS (BLDC 헤어드라이어, 화이트)",
-    "model_code": "THE NEW MG1800 PLUS",
-    "release_date": "2025-08",
-    "official_price_krw": 63000,
-    "list_price_krw": 84000,
-    "sale_price_krw": 69000,
-    "reference_url": "https://www.jmwmall.co.kr/goods/goods_view.php?goodsNo=1000000537"
+    "name": "노시부 프로 전동식 의료용 콧물흡입기 (NO-06-01 외)",
+    "brand": "노시부코리아 (Nosiboo)",
+    "current_model_verified_at": "2026-12-26",
+    "price_regular": 298000,
+    "price_sale": 269000,
+    "rating": 4.9,
+    "review_count": 12706,
+    "cert": "수인 19-4062호 / ISO 13485",
+    "official_url": "https://brand.naver.com/nosibookorea/products/10790761925"
   },
   "offer": {
     "channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
-    "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-    "coupang_terms_removed": true
+    "coupang_terms_removed": true,
+    "link_placeholders": [
+      "{NAVER_CONNECT_LINK_1}",
+      "{NAVER_CONNECT_LINK_2}"
+    ],
+    "ftc_disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
   },
   "images": [
-    "images/jmw_mg1800_1.jpg",
-    "images/jmw_mg1800_2.jpg",
-    "images/jmw_mg1800_3.jpg"
+    "pipeline/images/nosiboo_pro_1.jpg",
+    "pipeline/images/nosiboo_pro_2.jpg",
+    "pipeline/images/nosiboo_pro_3.jpg"
   ],
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE [인용구 - 소제목 박스], 요약·비교는 [인용구 - 박스형], 팁은 [인용구 - 따옴표], 전환부마다 [구분선], 핵심 수치 2곳(410g/11m/s)은 [형광펜: 노랑] 서식을 적용하세요. brandconnect.naver.com에서 'JMW THE NEW MG1800 PLUS' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 삽입한 뒤 임시저장(발행 금지)해 주세요.",
+  "length_chars": 2815,
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지해 주세요. 모든 [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [형광펜: 노랑]은 노란 형광펜, [구분선]은 구분선으로 넣어 주세요. 네이버 쇼핑 커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '노시부 프로' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 넣고 임시저장까지만 진행해 주세요.",
   "tistory_note": {
-    "status": "saved",
-    "saved_at": "2026-12-25 19:23 KST",
-    "title": "아기 물티슈 워머, 따뜻하자고 50도 맞춰두면 오히려 말라버리는 이유",
-    "category": "육아·아기 돌봄",
-    "length_chars": 2758,
-    "adsense_mid_ad": "50.8% 지점 1곳 삽입 완료",
-    "internal_link": "https://mryokoy.tistory.com/31",
-    "unanswered_comments_replied": 0,
-    "recommended_publish_at": "2026-12-25 19:42 KST"
+    "status": "in_progress",
+    "title": "겨울 샤워 후 하얀 각질, 뜨거운 물 10분 대신 바꿀 3가지 습관",
+    "category": "아빠 그루밍·건강",
+    "target_keyword": "겨울 샤워 후 각질 관리",
+    "recommended_publish_at": "2026-12-26 08:41 KST",
+    "mode": "pure_info_no_affiliate"
   }
 }
