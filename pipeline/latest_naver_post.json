@@ -39,18 +39,23 @@
   "length_chars": 2560,
   "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지해 주세요. 모든 [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [형광펜: 노랑]은 노란 형광펜, [구분선]은 구분선으로 넣어 주세요. 네이버 쇼핑 커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '벤딕트 넥서스' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 넣고 임시저장까지만 진행해 주세요.",
   "tistory_note": {
-    "status": "pending",
+    "status": "saved",
+    "saved_at": "2026-12-26 19:38 KST",
     "master_guideline": "v2.0",
     "title": "아기 기저귀 단계 올리는 기준, 몸무게 표만 보고 바꾸면 새는 이유",
     "category": "육아·아기 돌봄",
     "target_keyword": "아기 기저귀 단계 올리는 기준",
     "recommended_publish_at": "2026-12-26 19:56 KST",
     "mode": "pure_info_no_affiliate_v2",
+    "length_chars": 2789,
+    "self_score": "96/100 (발행 권장)",
+    "adsense_mid_ad": "49.7% 지점 문맥 전환부 1곳 삽입 완료 (PC 747083 / Mobile 747086)",
     "internal_links": [
       "https://mryokoy.tistory.com/95",
       "https://mryokoy.tistory.com/112",
       "https://mryokoy.tistory.com/115"
     ],
-    "note": "마스터 지침 V2.0 첫 적용 원고 임시저장 진행 중"
+    "unanswered_comments_replied": 0,
+    "note": "마스터 지침 V2.0 첫 적용 원고 임시저장 및 재진입 복원 검증 완료. 공개 RSS 최신은 /117(겨울 수건 쉰내, 12-26 13:47 공개), 발행 시 /118."
   }
 }
