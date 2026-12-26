@@ -1,24 +1,25 @@
 {
-  "updated_at": "2026-12-26 07:20 KST",
-  "slot": "morning",
+  "updated_at": "2026-12-26 19:26 KST",
+  "slot": "evening",
   "platform": "naver_blog",
   "blog_id": "mryokoy",
   "format_version": "v2_blockquote_emoji",
-  "title": "노시부 프로 콧물흡입기, 새벽에 수동 코뻥 포기하고 정착하는 이유",
-  "category": "육아·아기 돌봄",
-  "target_keyword": "노시부 프로 전동식 의료용 콧물흡입기",
-  "search_keyword": "노시부 프로 전동식 의료용 콧물흡입기",
-  "recommended_publish_at": "2026-12-26 08:19 KST",
+  "title": "벤딕트 넥서스 VDT-NX1A, 한겨울 방전·타이어 경고등을 하나로 끝내는 이유",
+  "category": "자동차·반려견·일상",
+  "target_keyword": "벤딕트 4in1 점프스타터 공기압주입기 넥서스 VDT-NX1A",
+  "search_keyword": "벤딕트 4in1 점프스타터 넥서스 VDT-NX1A",
+  "recommended_publish_at": "2026-12-26 20:14 KST",
   "product": {
-    "name": "노시부 프로 전동식 의료용 콧물흡입기 (NO-06-01 외)",
-    "brand": "노시부코리아 (Nosiboo)",
+    "name": "벤딕트 4in1 점프스타터 공기압주입기 넥서스 (VDT-NX1A)",
+    "brand": "벤딕트 (Vendict)",
     "current_model_verified_at": "2026-12-26",
-    "price_regular": 298000,
-    "price_sale": 269000,
+    "price_regular": 190000,
+    "price_sale": 99000,
+    "shipping": 2500,
     "rating": 4.9,
-    "review_count": 12706,
-    "cert": "수인 19-4062호 / ISO 13485",
-    "official_url": "https://brand.naver.com/nosibookorea/products/10790761925"
+    "review_count": 708,
+    "cert": "안전인증 YU102575-26001 / 전파인증 R-R-Wb5-VDT-NX1A",
+    "official_url": "https://content.vendict.co.kr/41e9ea3f-b082-8159-8836-f49db71710d8"
   },
   "offer": {
     "channel": "naver_shopping_connect",
@@ -31,24 +32,25 @@
     "ftc_disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
   },
   "images": [
-    "pipeline/images/nosiboo_pro_1.jpg",
-    "pipeline/images/nosiboo_pro_2.jpg",
-    "pipeline/images/nosiboo_pro_3.jpg"
+    "pipeline/images/vendict_nexus_1.jpg",
+    "pipeline/images/vendict_nexus_2.jpg",
+    "pipeline/images/vendict_nexus_3.jpg"
   ],
-  "length_chars": 2815,
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지해 주세요. 모든 [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [형광펜: 노랑]은 노란 형광펜, [구분선]은 구분선으로 넣어 주세요. 네이버 쇼핑 커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '노시부 프로' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 넣고 임시저장까지만 진행해 주세요.",
+  "length_chars": 2560,
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지해 주세요. 모든 [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [형광펜: 노랑]은 노란 형광펜, [구분선]은 구분선으로 넣어 주세요. 네이버 쇼핑 커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '벤딕트 넥서스' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 넣고 임시저장까지만 진행해 주세요.",
   "tistory_note": {
-    "status": "saved",
-    "saved_at": "2026-12-26 12:03 KST",
-    "title": "겨울 샤워 후 하얀 각질, 뜨거운 물 10분 대신 바꿀 3가지 습관",
-    "category": "아빠 그루밍·건강",
-    "target_keyword": "겨울 샤워 후 각질 관리",
-    "recommended_publish_at": "2026-12-26 08:41 KST",
-    "mode": "pure_info_no_affiliate",
-    "length_chars": 2725,
-    "adsense_mid_ad": "58.2% 지점 1곳 삽입 완료 (PC 747083 / Mobile 747086)",
-    "internal_link": "https://mryokoy.tistory.com/111",
-    "unanswered_comments_replied": 0,
-    "note": "캡차 해결 후 임시저장 및 재진입 복원 검증 완료. 공개 RSS 최신은 /115(아기 물티슈 워머, 12-26 08:47 발행), 이번 글은 미발행."
+    "status": "pending",
+    "master_guideline": "v2.0",
+    "title": "아기 기저귀 단계 올리는 기준, 몸무게 표만 보고 바꾸면 새는 이유",
+    "category": "육아·아기 돌봄",
+    "target_keyword": "아기 기저귀 단계 올리는 기준",
+    "recommended_publish_at": "2026-12-26 19:56 KST",
+    "mode": "pure_info_no_affiliate_v2",
+    "internal_links": [
+      "https://mryokoy.tistory.com/95",
+      "https://mryokoy.tistory.com/112",
+      "https://mryokoy.tistory.com/115"
+    ],
+    "note": "마스터 지침 V2.0 첫 적용 원고 임시저장 진행 중"
   }
 }
