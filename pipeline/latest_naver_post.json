@@ -1,45 +1,43 @@
 {
-  "updated_at": "2026-12-27 07:19 KST",
-  "slot": "morning",
-  "platform": "naver_blog",
-  "blog_id": "mryokoy",
-  "format_version": "v2_blockquote_emoji",
-  "title": "조지루시 EE-FAH50K, 가열식 가습기 밤 소음 잡으려다 알았어요",
-  "category": "살림·가전·생활템",
-  "target_keyword": "조지루시 STAN 가열식 가습기 4L EE-FAH50K",
-  "search_keyword": "조지루시 EE-FAH50K",
-  "recommended_publish_at": "2026-12-27 08:12 KST",
+  "updated_at": "2026-12-27T19:16:00+09:00",
+  "slot": "evening",
+  "date": "2026-12-27",
+  "category": "아빠 그루밍·뷰티",
+  "title": "닥터지 레드 블레미쉬 포 맨 올인원, 겨울에도 오일컷 찾는 이유",
+  "target_keyword": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션",
+  "recommended_publish_time": "2026-12-27 20:18",
   "product": {
-    "name": "조지루시 STAN 가열식 가습기 4L EE-FAH50K (화이트 WA / 블랙 BA)",
-    "brand": "조지루시 (Zojirushi)",
-    "current_model_verified_at": "2026-12-27",
-    "price_regular": 419000,
-    "price_sale_min": 360820,
-    "shipping": 0,
-    "rating": 4.7,
-    "review_count": 172,
-    "released_at": "2026-09",
-    "official_url": "https://zojirushi.co.kr/product/detail.html?product_no=181&cate_no=25&display_group=1"
+    "name": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션 150ml",
+    "brand": "닥터지 (고운세상코스메틱)",
+    "search_keyword": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션 150ml",
+    "current_verified": true,
+    "verified_date": "2026-12-27",
+    "prices": {
+      "enuri_lowest": "14,200원 (배송비 3,000원 별도)",
+      "enuri_free_ship": "16,210원 (무료배송)",
+      "oliveyoung_gift_set": "20,300원 (150+30ml 기획, 정가 32,000원, 평점 4.9 / 리뷰 3,064건)",
+      "kurly": "15,900원 (배송비 3,000원 별도)"
+    },
+    "oliveyoung_goods_no": "A000000185235"
   },
   "offer": {
-    "channel": "naver_shopping_connect",
+    "primary_channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
-    "coupang_terms_removed": true,
-    "link_placeholders": [
-      "{NAVER_CONNECT_LINK_1}",
-      "{NAVER_CONNECT_LINK_2}"
-    ],
-    "ftc_disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
+    "alternative_channel": "oliveyoung_curator",
+    "ftc_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    "no_coupang_terms": true
   },
   "images": [
-    "pipeline/images/zojirushi_fah50k_1.jpg",
-    "pipeline/images/zojirushi_fah50k_2.jpg",
-    "pipeline/images/zojirushi_fah50k_3.jpg"
+    "pipeline/images/drg_oilcut_1.jpg",
+    "pipeline/images/drg_oilcut_2.jpg",
+    "pipeline/images/drg_oilcut_3.jpg"
   ],
-  "length_chars": 2650,
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지해 주세요. 모든 [인용구 - 소제목 박스], [인용구 - 박스형], [인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [형광펜: 노랑]은 노란 형광펜, [구분선]은 구분선으로 넣어 주세요. 네이버 쇼핑 커넥트(brandconnect.naver.com/1018361254596512/affiliate/products)에서 '조지루시 EE-FAH50K' naver.me 링크를 발급해 {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2} 두 곳에 넣고 임시저장까지만 진행해 주세요.",
+  "image_note": "무브랜드 미니멀 펌프 용기 대표 이미지(Pexels 7815016, 10744792, 8533219). 공식 제품 사진으로 교체하면 더 자연스럽습니다.",
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE [인용구 - 소제목 박스], 요약·비교는 [인용구 - 박스형], 팁은 [인용구 - 따옴표], 전환마다 [구분선], 핵심 수치는 [형광펜: 노랑]을 적용하세요. 브랜드커넥트(naver.me) 링크 2곳을 발급해 넣고 쿠팡 표현이 섞이지 않게 임시저장하세요.",
   "tistory_note": {
-    "status": "v2_evening_only",
-    "note": "티스토리 마스터 지침 V2.0(하루 최대 1편·주 3~4편)에 따라 아침 슬롯은 네이버 블로그만 작성합니다. 어제 저녁 임시저장한 /118(아기 기저귀 단계 올리는 기준…, 96/100) 발행 여부를 건직님이 확인 중입니다."
+    "status": "drafting",
+    "category": "자동차·라이딩",
+    "title": "겨울철 자동차 워셔액 어는 온도, -25℃ 원액인데도 어는 이유",
+    "v2_score": "95/100"
   }
 }
