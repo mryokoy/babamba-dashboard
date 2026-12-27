@@ -1,44 +1,45 @@
 {
-  "updated_at": "2026-12-27T19:16:00+09:00",
-  "slot": "evening",
-  "date": "2026-12-27",
-  "category": "아빠 그루밍·뷰티",
-  "title": "닥터지 레드 블레미쉬 포 맨 올인원, 겨울에도 오일컷 찾는 이유",
-  "target_keyword": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션",
-  "recommended_publish_time": "2026-12-27 20:18",
+  "slot": "morning",
+  "date": "2026-12-28",
+  "platform": "naver_blog",
+  "blog_id": "mryokoy",
+  "format_version": "v2_blockquote_emoji",
+  "category": "육아·아기 돌봄",
+  "title": "브라운 체온계 IRT6525KO, 새벽에 불 안 켜고 재도 되는 이유",
+  "target_keyword": "브라운 체온계 IRT6525KO",
+  "recommended_publish_at": "2026-12-28 08:17 KST",
   "product": {
-    "name": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션 150ml",
-    "brand": "닥터지 (고운세상코스메틱)",
-    "search_keyword": "닥터지 레드 블레미쉬 포 맨 올인원 오일컷 로션 150ml",
-    "current_verified": true,
-    "verified_date": "2026-12-27",
-    "prices": {
-      "enuri_lowest": "14,200원 (배송비 3,000원 별도)",
-      "enuri_free_ship": "16,210원 (무료배송)",
-      "oliveyoung_gift_set": "20,300원 (150+30ml 기획, 정가 32,000원, 평점 4.9 / 리뷰 3,064건)",
-      "kurly": "15,900원 (배송비 3,000원 별도)"
-    },
-    "oliveyoung_goods_no": "A000000185235"
+    "name": "브라운 체온계 IRT6525KO",
+    "model_code": "IRT6525KO",
+    "search_keyword": "브라운 체온계 IRT6525KO",
+    "current_verified_at": "2026-12-28",
+    "official_price_krw": 104000,
+    "shipping_krw": 3000,
+    "rating": 4.9,
+    "review_count": 20776,
+    "source_url": "https://brand.naver.com/braunhealthcare/products/11314499777",
+    "manual_url": "https://kr.braunhealthcare.com/wp-content/uploads/2023/06/IRT6525KO_OM_A008258R0_r4_12OCT22.pdf"
   },
   "offer": {
     "primary_channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
-    "alternative_channel": "oliveyoung_curator",
-    "ftc_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-    "no_coupang_terms": true
+    "no_coupang_terms": true,
+    "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    "link_placeholders": [
+      "{NAVER_CONNECT_LINK_1}",
+      "{NAVER_CONNECT_LINK_2}"
+    ]
   },
   "images": [
-    "pipeline/images/drg_oilcut_1.jpg",
-    "pipeline/images/drg_oilcut_2.jpg",
-    "pipeline/images/drg_oilcut_3.jpg"
+    "pipeline/images/braun_irt6525ko_1.jpg",
+    "pipeline/images/braun_irt6525ko_2.jpg",
+    "pipeline/images/braun_irt6525ko_3.jpg"
   ],
-  "image_note": "무브랜드 미니멀 펌프 용기 대표 이미지(Pexels 7815016, 10744792, 8533219). 공식 제품 사진으로 교체하면 더 자연스럽습니다.",
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE [인용구 - 소제목 박스], 요약·비교는 [인용구 - 박스형], 팁은 [인용구 - 따옴표], 전환마다 [구분선], 핵심 수치는 [형광펜: 노랑]을 적용하세요. 브랜드커넥트(naver.me) 링크 2곳을 발급해 넣고 쿠팡 표현이 섞이지 않게 임시저장하세요.",
+  "image_note": "Pexels 무드 대표 이미지 3장입니다(외국인 모델 얼굴 없음). 발행 시 브랜드커넥트/공식몰 브라운 IRT6525KO 실사 사진으로 교체하시면 전환율이 더 좋습니다.",
+  "muse_note": "이모지(😅, 📌, 🤫, 💡, 👍, ✔️, 👉, ㅎㅎ)는 절대 누락하지 말고 원문 그대로 유지하세요. [인용구 - 박스형], [인용구 - 소제목 박스], [인용구 - 따옴표]는 네이버 스마트에디터 인용구 서식으로, [형광펜: 노랑]은 노란 형광펜으로, [구분선]은 구분선으로 적용하세요. {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2}는 brandconnect.naver.com/1018361254596512/affiliate/products 에서 '브라운 체온계 IRT6525KO' 검색 후 발급한 naver.me 링크로 교체해 임시저장만 해 주세요.",
   "tistory_note": {
-    "status": "saved",
-    "saved_at": "2026-12-27 19:23 KST",
-    "category": "자동차·라이딩",
-    "title": "겨울철 자동차 워셔액 어는 온도, -25℃ 원액인데도 어는 이유",
-    "v2_score": "95/100"
+    "mode": "v2_evening_only",
+    "status": "skipped_morning",
+    "note": "티스토리 마스터 지침 V2.0에 따라 아침 슬롯은 네이버 단독 작성입니다. 어제(12-27) 저녁 임시저장한 티스토리 /119('겨울철 자동차 워셔액 어는 온도, -25℃ 원액인데도 어는 이유', 95/100)는 건직님 검수·발행 대기 중입니다."
   }
 }
