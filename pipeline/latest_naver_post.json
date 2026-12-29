@@ -1,27 +1,25 @@
 {
-  "slot": "morning",
+  "slot": "evening",
   "date": "2026-12-29",
   "platform": "naver_blog",
   "blog_id": "mryokoy",
   "format_version": "v2_blockquote_emoji",
-  "category": "아빠 그루밍·뷰티",
-  "title": "토리든 다이브인 포맨 올인원 200g, 겨울에도 끈적임 없이 수분 채우는 이유",
-  "target_keyword": "토리든 다이브인 포맨 저분자 히알루론산 올인원",
-  "recommended_publish_at": "2026-12-29 08:13 KST",
+  "category": "자동차·반려견·일상",
+  "title": "샤오미 에어펌프 2 프로 MJCQB07PQW, 겨울 아침 공기압 경고등 45초 컷 이유",
+  "target_keyword": "샤오미 에어펌프 2 프로 MJCQB07PQW",
+  "recommended_publish_at": "2026-12-29 20:16 KST",
   "product": {
-    "name": "토리든 다이브인 포맨 저분자 히알루론산 올인원",
-    "model_code": "200g (단품/기획 +20g)",
-    "search_keyword": "토리든 다이브인 포맨 저분자 히알루론산 올인원 200g",
+    "name": "샤오미 휴대용 전기 에어펌프 2 Pro",
+    "model_code": "MJCQB07PQW",
+    "search_keyword": "샤오미 휴대용 전기 에어펌프 2 프로 MJCQB07PQW",
     "current_verified_at": "2026-12-29",
-    "msrp_krw": 24000,
-    "oliveyoung_price_krw": 14900,
-    "hwahae_price_krw": 17900,
-    "naver_2pack_price_krw": 37000,
-    "naver_2pack_30d_avg_krw": 34280,
-    "danawa_single_min_krw": 12990,
-    "release_month": "2024-07",
-    "awards": "2026 화해 뷰티 어워드 남성 올인원 2위",
-    "source_url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000207111"
+    "official_msrp_krw": 79800,
+    "domestic_gmarket_krw": 68640,
+    "domestic_11st_krw": 72800,
+    "overseas_enuri_min_krw": 54740,
+    "release_month": "2024-08",
+    "kc_cert": "YU10872-24001",
+    "source_url": "https://www.mi.com/kr/product/xiaomi-portable-electric-air-compressor-2-pro/specs/"
   },
   "offer": {
     "primary_channel": "naver_shopping_connect",
@@ -34,14 +32,15 @@
     ]
   },
   "images": [
-    "pipeline/images/torriden_divein_formen_1.jpg",
-    "pipeline/images/torriden_divein_formen_2.jpg",
-    "pipeline/images/torriden_divein_formen_3.jpg"
+    "pipeline/images/xiaomi_air2pro_1.jpg",
+    "pipeline/images/xiaomi_air2pro_2.jpg",
+    "pipeline/images/xiaomi_air2pro_3.jpg"
   ],
-  "image_note": "Pexels 미니멀 스킨케어 무드 대표 이미지 3장입니다(외국인 모델 얼굴 없음). 발행 시 브랜드커넥트/공식몰 토리든 다이브인 포맨 200g 실사 사진으로 교체하시면 전환율이 더 좋습니다.",
-  "muse_note": "이모지(😅, 📌, 💧, 👍, ⚡, ㅎㅎ, ✨, 💡, 💬, ✔️, 👉, 😊)는 절대 누락하지 말고 원문 그대로 유지하세요. [인용구 - 박스형], [인용구 - 소제목 박스], [인용구 - 따옴표]는 네이버 스마트에디터 인용구 서식으로, [형광펜: 노랑]은 노란 형광펜으로, [구분선]은 구분선으로 적용하세요. {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2}는 brandconnect.naver.com/1018361254596512/affiliate/products 에서 '토리든 다이브인 포맨 저분자 히알루론산 올인원 200g' 검색 후 발급한 naver.me 링크로 교체해 임시저장만 해 주세요.",
+  "image_note": "Xiaomi 대한민국 공식 제품 이미지 3장(700px JPEG 변환 완료, 본체 스튜디오·고압 노즐·27mm 실린더/배터리 내부 투시 컷).",
+  "muse_note": "이모지(😅, 📌, ✔️, 👉, ⏱️, ㅠㅠ, ⚡, 🔋, 👍, 💡, 🔦, ✨, 🤔, 😊, 💬)는 절대 누락하지 말고 원문 그대로 유지하세요. [인용구 - 박스형], [인용구 - 소제목 박스], [인용구 - 따옴표]는 네이버 스마트에디터 인용구 서식으로, [형광펜: 노랑]은 노란 형광펜으로, [구분선]은 구분선으로 적용하세요. {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2}는 brandconnect.naver.com/1018361254596512/affiliate/products 에서 '샤오미 휴대용 전기 에어펌프 2 프로 MJCQB07PQW' 검색 후 발급한 naver.me 링크로 교체해 임시저장만 해 주세요.",
   "tistory_note": {
-    "mode": "morning_naver_only",
-    "reason": "티스토리 마스터 지침 V2.0 적용 — 신규 글은 하루 최대 1편(저녁 슬롯 중심)만 작성"
+    "mode": "evening_v2_new_post",
+    "category": "아빠 그루밍·건강",
+    "topic": "면도 후 턱 밑 빨간 트러블, 면도날 바꾸기 전 먼저 확인해야 할 원인 (가성모낭염 vs 세균성 모낭염)"
   }
 }
