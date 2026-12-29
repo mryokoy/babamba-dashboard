@@ -1,46 +1,43 @@
 {
-  "slot": "evening",
-  "date": "2026-12-29",
+  "slot": "morning",
+  "date": "2026-12-30",
   "platform": "naver_blog",
   "blog_id": "mryokoy",
-  "format_version": "v2_blockquote_emoji",
-  "category": "자동차·반려견·일상",
-  "title": "샤오미 에어펌프 2 프로 MJCQB07PQW, 겨울 아침 공기압 경고등 45초 컷 이유",
-  "target_keyword": "샤오미 에어펌프 2 프로 MJCQB07PQW",
-  "recommended_publish_at": "2026-12-29 20:16 KST",
+  "format": "v2_blockquote_emoji",
+  "category": "살림·가전·생활템",
+  "title": "위닉스 뽀송 DN4H180-NYK, 겨울에 미리 사야 아끼는 이유",
+  "target_keyword": "위닉스 뽀송 DN4H180-NYK",
+  "search_keyword": "위닉스 뽀송 18L DN4H180-NYK",
+  "recommended_publish_at": "2026-12-30 08:17 KST",
   "product": {
-    "name": "샤오미 휴대용 전기 에어펌프 2 Pro",
-    "model_code": "MJCQB07PQW",
-    "search_keyword": "샤오미 휴대용 전기 에어펌프 2 프로 MJCQB07PQW",
-    "current_verified_at": "2026-12-29",
-    "official_msrp_krw": 79800,
-    "domestic_gmarket_krw": 68640,
-    "domestic_11st_krw": 72800,
-    "overseas_enuri_min_krw": 54740,
-    "release_month": "2024-08",
-    "kc_cert": "YU10872-24001",
-    "source_url": "https://www.mi.com/kr/product/xiaomi-portable-electric-air-compressor-2-pro/specs/"
+    "name": "위닉스 뽀송 제습기 18L (퓨어그레이)",
+    "model_code": "DN4H180-NYK",
+    "verified_date": "2026-12-30",
+    "msrp_krw": 489000,
+    "verified_prices": {
+      "winix_official_member": 429000,
+      "emart_shinsegae_ssg": 328408,
+      "gmarket_auction": 337460,
+      "11st": 347750
+    },
+    "kc_cert": "YH07213-22001G",
+    "energy_grade": 1,
+    "daily_capacity_l": 18,
+    "tank_capacity_l": 6.5,
+    "power_w": 300,
+    "min_noise_db": 33.5
   },
+  "images": [
+    "pipeline/images/winix_dn4h180nyk_1.jpg",
+    "pipeline/images/winix_dn4h180nyk_2.jpg",
+    "pipeline/images/winix_dn4h180nyk_3.jpg"
+  ],
   "offer": {
     "primary_channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
+    "ftc_disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
     "no_coupang_terms": true,
-    "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-    "link_placeholders": [
-      "{NAVER_CONNECT_LINK_1}",
-      "{NAVER_CONNECT_LINK_2}"
-    ]
+    "link_placeholder": "[네이버 쇼핑 커넥트 링크 삽입]"
   },
-  "images": [
-    "pipeline/images/xiaomi_air2pro_1.jpg",
-    "pipeline/images/xiaomi_air2pro_2.jpg",
-    "pipeline/images/xiaomi_air2pro_3.jpg"
-  ],
-  "image_note": "Xiaomi 대한민국 공식 제품 이미지 3장(700px JPEG 변환 완료, 본체 스튜디오·고압 노즐·27mm 실린더/배터리 내부 투시 컷).",
-  "muse_note": "이모지(😅, 📌, ✔️, 👉, ⏱️, ㅠㅠ, ⚡, 🔋, 👍, 💡, 🔦, ✨, 🤔, 😊, 💬)는 절대 누락하지 말고 원문 그대로 유지하세요. [인용구 - 박스형], [인용구 - 소제목 박스], [인용구 - 따옴표]는 네이버 스마트에디터 인용구 서식으로, [형광펜: 노랑]은 노란 형광펜으로, [구분선]은 구분선으로 적용하세요. {NAVER_CONNECT_LINK_1}, {NAVER_CONNECT_LINK_2}는 brandconnect.naver.com/1018361254596512/affiliate/products 에서 '샤오미 휴대용 전기 에어펌프 2 프로 MJCQB07PQW' 검색 후 발급한 naver.me 링크로 교체해 임시저장만 해 주세요.",
-  "tistory_note": {
-    "mode": "evening_v2_new_post",
-    "category": "아빠 그루밍·건강",
-    "topic": "면도 후 턱 밑 빨간 트러블, 면도날 바꾸기 전 먼저 확인해야 할 원인 (가성모낭염 vs 세균성 모낭염)"
-  }
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 [인용구 - 소제목 박스]/[인용구 - 박스형]/[인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [구분선]과 [형광펜: 노랑]도 그대로 반영해 주세요. 본문·CTA·해시태그에 쿠팡 전용 표현이 0건인 네이버 쇼핑 커넥트 전용 원고입니다. brandconnect.naver.com/1018361254596512/affiliate/products에서 '위닉스 뽀송 DN4H180-NYK' naver.me 링크를 발급해 두 곳에 넣고 임시저장해 주세요."
 }
