@@ -1,36 +1,37 @@
 {
-  "slot": "morning",
+  "slot": "evening",
   "date": "2026-12-30",
   "platform": "naver_blog",
   "blog_id": "mryokoy",
   "format": "v2_blockquote_emoji",
-  "category": "살림·가전·생활템",
-  "title": "위닉스 뽀송 DN4H180-NYK, 겨울에 미리 사야 아끼는 이유",
-  "target_keyword": "위닉스 뽀송 DN4H180-NYK",
-  "search_keyword": "위닉스 뽀송 18L DN4H180-NYK",
-  "recommended_publish_at": "2026-12-30 08:17 KST",
+  "category": "육아·아기 돌봄",
+  "title": "보르르 분유포트 B17-505, 새벽 수유 손목이 편한 이유",
+  "target_keyword": "보르르 분유포트 B17-505",
+  "search_keyword": "보르르 분유포트 B17-505 1.3L",
+  "recommended_publish_at": "2026-12-30 20:14 KST",
   "product": {
-    "name": "위닉스 뽀송 제습기 18L (퓨어그레이)",
-    "model_code": "DN4H180-NYK",
+    "name": "보르르 분유포트 1.3L",
+    "model_code": "B17-505",
     "verified_date": "2026-12-30",
-    "msrp_krw": 489000,
     "verified_prices": {
-      "winix_official_member": 429000,
-      "emart_shinsegae_ssg": 328408,
-      "gmarket_auction": 337460,
-      "11st": 347750
+      "11st": 116930,
+      "gmarket_auction": 116940,
+      "nosearch_30d_range": "95000~123300"
     },
-    "kc_cert": "YH07213-22001G",
-    "energy_grade": 1,
-    "daily_capacity_l": 18,
-    "tank_capacity_l": 6.5,
-    "power_w": 300,
-    "min_noise_db": 33.5
+    "kc_cert": "HU072131-19006A",
+    "kc_emc": "R-R-brr-B17-505",
+    "capacity_l": 1.3,
+    "port_weight_g": 720,
+    "power_w": 700,
+    "temp_range_c": "40~90",
+    "material_heating_plate": "SUS316",
+    "dechlorination_min": 3,
+    "cord_cm": 100
   },
   "images": [
-    "pipeline/images/winix_dn4h180nyk_1.jpg",
-    "pipeline/images/winix_dn4h180nyk_2.jpg",
-    "pipeline/images/winix_dn4h180nyk_3.jpg"
+    "pipeline/images/borr_b17_505_1.jpg",
+    "pipeline/images/borr_b17_505_2.jpg",
+    "pipeline/images/borr_b17_505_3.jpg"
   ],
   "offer": {
     "primary_channel": "naver_shopping_connect",
@@ -39,5 +40,5 @@
     "no_coupang_terms": true,
     "link_placeholder": "[네이버 쇼핑 커넥트 링크 삽입]"
   },
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 [인용구 - 소제목 박스]/[인용구 - 박스형]/[인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [구분선]과 [형광펜: 노랑]도 그대로 반영해 주세요. 본문·CTA·해시태그에 쿠팡 전용 표현이 0건인 네이버 쇼핑 커넥트 전용 원고입니다. brandconnect.naver.com/1018361254596512/affiliate/products에서 '위닉스 뽀송 DN4H180-NYK' naver.me 링크를 발급해 두 곳에 넣고 임시저장해 주세요."
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 [인용구 - 소제목 박스]/[인용구 - 박스형]/[인용구 - 따옴표]에 스마트에디터 ONE 인용구 서식을 적용하고, [구분선]과 [형광펜: 노랑]도 그대로 반영해 주세요. 본문·CTA·해시태그에 쿠팡 전용 표현이 0건인 네이버 쇼핑 커넥트 전용 원고입니다. brandconnect.naver.com/1018361254596512/affiliate/products에서 '보르르 분유포트 B17-505' naver.me 링크를 발급해 두 곳에 넣고 임시저장해 주세요."
 }
