@@ -1,33 +1,32 @@
 {
   "date": "2026-12-31",
-  "slot": "morning",
+  "slot": "evening",
   "naver_blog": "mryokoy",
   "format": "v2_blockquote_emoji",
-  "category": "여행·숙소·나들이",
-  "title": "네스트호텔 인천 겨울 온수풀, 투숙객도 놓치기 쉬운 별도 요금",
-  "search_keyword": "네스트호텔 인천 스트란트 겨울 온수풀",
-  "recommended_publish_at": "2026-12-31 08:21 KST",
-  "target_hotel": {
-    "name": "네스트호텔 인천 (Nest Hotel Incheon)",
-    "address": "인천광역시 중구 영종해안남로 19-5 (운서동)",
-    "phone": "032-743-9000",
-    "pool_phone": "032-743-9054",
-    "official_url": "https://www.nesthotel.co.kr/english/infinitypool/strand02_05.asp",
+  "category": "아빠 그루밍·뷰티",
+  "title": "닥터지 레드 블레미쉬 포 맨 진정 올인원, 겨울에도 덜 번들거리는 이유",
+  "search_keyword": "닥터지 레드 블레미쉬 포 맨 진정 올인원 150ml",
+  "recommended_publish_at": "2026-12-31 20:19 KST",
+  "target_product": {
+    "brand": "닥터지 (Dr.G)",
+    "name": "닥터지 레드 블레미쉬 포 맨 진정 올인원 150ml (구 올인원 플루이드 리뉴얼)",
+    "oliveyoung_goods_no": "A000000223781",
+    "official_url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000223781",
+    "regular_price": 32000,
+    "verified_price": 21900,
     "verified_date": "2026-12-31",
-    "white_season_resident_fee": "월~목 대인 20,000원(종일 28,000원)·소인 12,000원 / 금~일·공휴일 대인 33,000원(종일 37,000원)·소인 13,000원 (현장 결제만, 36개월 미만 성인 1인당 1명 무료)"
+    "note": "2025-02 리뉴얼 현행 모델 확인 완료. 2026-12-31 올리브영 공개가 21,900원(31% 할인, 무료배송)."
   },
   "offer": {
-    "channel": "naver_travel_connect",
-    "naver_connect_preferred": true,
-    "travel_connect_preferred": true,
-    "commission_note": "국내·해외 호텔 4% (클릭 후 24시간 내 예약·이용 완료 정산)",
-    "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "disclosure_line": "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다."
+    "channel": "oliveyoung_curator",
+    "oliveyoung_goods_no": "A000000223781",
+    "search_url": "https://m.oliveyoung.co.kr/m/mtn/affiliate/product/search",
+    "disclosure_line": "이 포스팅은 올리브영 쇼핑 큐레이터 활동의 일환으로, 구매가 발생할 경우 일정액의 수수료를 제공받습니다."
   },
   "images": [
-    "pipeline/images/nest_hotel_20261231_1.jpg",
-    "pipeline/images/nest_hotel_20261231_2.jpg",
-    "pipeline/images/nest_hotel_20261231_3.jpg"
+    "pipeline/images/drg_men_20261231_1.jpg",
+    "pipeline/images/drg_men_20261231_2.jpg",
+    "pipeline/images/drg_men_20261231_3.jpg"
   ],
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, [네이버 여행 커넥트 링크 삽입 자리] 2곳에 네스트호텔 인천 naver.me 링크를 넣어주세요. #내돈내산 태그 사용 금지."
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, [올리브영 쇼핑 큐레이터 링크 삽입 자리] 2곳에 A000000223781의 oy.run 링크를 넣어주세요."
 }
