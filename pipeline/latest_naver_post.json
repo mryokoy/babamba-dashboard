@@ -1,32 +1,33 @@
 {
-  "date": "2027-01-01",
-  "slot": "evening",
+  "date": "2027-01-02",
+  "slot": "morning",
   "naver_blog": "mryokoy",
   "format": "v2_blockquote_emoji",
-  "category": "육아·아기 돌봄",
-  "title": "코니 아기띠 플렉스 SoftBreeze, 부부가 하나로 같이 쓰는 이유",
-  "search_keyword": "코니아기띠 플렉스 SoftBreeze KO71",
-  "recommended_publish_at": "2027-01-01 20:14 KST",
+  "category": "여행·숙소·나들이",
+  "title": "강릉 씨마크호텔 겨울 온수풀, 아기랑 가기 전에 꼭 볼 조건",
+  "search_keyword": "씨마크호텔 강릉 인피니티풀",
+  "recommended_publish_at": "2027-01-02 08:19 KST",
   "target_product": {
-    "brand": "코니(Konny / 코니바이에린)",
-    "name": "코니바이에린 코니아기띠 플렉스 SoftBreeze (사계절용, KO71)",
-    "kc_safety": "CB165A0006-2001",
-    "official_url": "https://www.29cm.co.kr/products/3075506",
-    "verified_price": 72900,
-    "verified_date": "2027-01-01 (네이버 공식몰 72,900원 / 정가 82,900원, 29CM 쿠폰가 69,250원 별도)",
-    "note": "사계절용 사이즈 조절 슬링 아기띠. 신생아~최대 20kg, 착용 자세 3가지, 플렉스(XS~XL)/플러스(M~4XL). 겉감 폴리에스터 62%·면 33%·폴리우레탄 5%, 안감 폴리에스터 100%, 웨빙 나일론 100%. 비교 모델 AirMesh(KO72, KC CB165A0006-2002)."
+    "brand": "씨마크호텔 (SEAMARQ Hotel)",
+    "name": "강릉 씨마크호텔 (5성급, 네이버 여행 상품 ID 1_36534206)",
+    "official_url": "https://www.seamarqhotel.com/",
+    "naver_travel_url": "https://hotels.naver.com/accommodation/a/1_36534206",
+    "verified_price": 310837,
+    "verified_date": "2027-01-02 (공식 홈페이지 2027 룸온리 319,000원~·룸+풀 374,000원~·조식+풀 470,800원~ / 네이버 여행 2026-12-28 기준 310,837원~ 판매중 확인)",
+    "note": "강원 강릉시 해안로406번길 2 (033-650-7000). 5층 클럽 인피니티 실외 34m·실내 15m 연중 온수풀(06:30~21:00, 점검 11:00~12:00), 체크아웃 후 이용 불가. WINTER FAMILY STAY(2027.01.04~02.28, 470,800원~)."
   },
   "offer": {
-    "channel": "naver_shopping_connect",
+    "channel": "naver_travel_connect",
     "naver_connect_preferred": true,
+    "commission_rate": "4% (국내 호텔)",
     "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "코니아기띠 플렉스 SoftBreeze",
-    "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
+    "search_keyword": "씨마크호텔",
+    "disclosure_line": "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다."
   },
   "images": [
-    "pipeline/images/konny_softbreeze_20270101_1.jpg",
-    "pipeline/images/konny_softbreeze_20270101_2.jpg",
-    "pipeline/images/konny_softbreeze_20270101_3.jpg"
+    "pipeline/images/seamarq_gangneung_20270102_1.jpg",
+    "pipeline/images/seamarq_gangneung_20270102_2.jpg",
+    "pipeline/images/seamarq_gangneung_20270102_3.jpg"
   ],
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 쇼핑 커넥트 링크 삽입 자리 1/2] 2곳에 코니아기띠 플렉스 SoftBreeze의 naver.me 단축 링크를 넣어주세요. 본문은 네이버 쇼핑 커넥트 기준으로 작성됐으며 쿠팡 전용 표현이 없습니다. 이미지 3번은 비교 대상 AirMesh(KO72) 공식 착용 이미지입니다."
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 여행 커넥트 링크 삽입 자리 1/2] 2곳에 씨마크호텔의 네이버 여행 커넥트(naver.me) 단축 링크를 넣어주세요. #내돈내산 태그 금지, 쿠팡 전용 표현 0건. 사진 3장은 모두 씨마크호텔 공식 홈페이지 이미지(1: 클럽 인피니티풀, 2: 프리미엄 디럭스 오션뷰 객실, 3: 1층 더 레스토랑)입니다."
 }
