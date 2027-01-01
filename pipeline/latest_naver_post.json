@@ -1,34 +1,32 @@
 {
   "date": "2027-01-01",
-  "slot": "morning",
+  "slot": "evening",
   "naver_blog": "mryokoy",
   "format": "v2_blockquote_emoji",
-  "category": "살림·가전·생활템",
-  "title": "한일전기 욕실 온풍기 HBH-L15R, 한파에도 아기 목욕이 편해진 이유",
-  "search_keyword": "한일전기 AI 플러스 HBH-L15R 욕실 온풍기",
-  "recommended_publish_at": "2027-01-01 08:17 KST",
+  "category": "육아·아기 돌봄",
+  "title": "코니 아기띠 플렉스 SoftBreeze, 부부가 하나로 같이 쓰는 이유",
+  "search_keyword": "코니아기띠 플렉스 SoftBreeze KO71",
+  "recommended_publish_at": "2027-01-01 20:14 KST",
   "target_product": {
-    "brand": "한일전기",
-    "name": "한일전기 AI 플러스 욕실 온풍기 HBH-L15R",
-    "danawa_pcode": "99480284",
-    "official_url": "https://prod.danawa.com/info/?cate=103301&pcode=99480284",
-    "kc_safety": "HU071837-25040",
-    "kc_rf": "R-R-mmc-HBH-L15R",
-    "verified_price": 159000,
-    "verified_date": "2026-12-18 (다나와 최저가 기준)",
-    "note": "2025-10 출시 현행 모델(26년 신제품 유통) 확인 완료. 1500W PTC, 13~15㎡(약 4~4.5평), 벽걸이+스탠드 겸용, 18~32℃ 자동온도조절, AI모드, 오토스윙, 리모컨, 무드등."
+    "brand": "코니(Konny / 코니바이에린)",
+    "name": "코니바이에린 코니아기띠 플렉스 SoftBreeze (사계절용, KO71)",
+    "kc_safety": "CB165A0006-2001",
+    "official_url": "https://www.29cm.co.kr/products/3075506",
+    "verified_price": 72900,
+    "verified_date": "2027-01-01 (네이버 공식몰 72,900원 / 정가 82,900원, 29CM 쿠폰가 69,250원 별도)",
+    "note": "사계절용 사이즈 조절 슬링 아기띠. 신생아~최대 20kg, 착용 자세 3가지, 플렉스(XS~XL)/플러스(M~4XL). 겉감 폴리에스터 62%·면 33%·폴리우레탄 5%, 안감 폴리에스터 100%, 웨빙 나일론 100%. 비교 모델 AirMesh(KO72, KC CB165A0006-2002)."
   },
   "offer": {
     "channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
     "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "한일전기 AI 플러스 HBH-L15R",
+    "search_keyword": "코니아기띠 플렉스 SoftBreeze",
     "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
   },
   "images": [
-    "pipeline/images/hanil_hbh_l15r_20270101_1.jpg",
-    "pipeline/images/hanil_hbh_l15r_20270101_2.jpg",
-    "pipeline/images/hanil_hbh_l15r_20270101_3.jpg"
+    "pipeline/images/konny_softbreeze_20270101_1.jpg",
+    "pipeline/images/konny_softbreeze_20270101_2.jpg",
+    "pipeline/images/konny_softbreeze_20270101_3.jpg"
   ],
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 쇼핑 커넥트 링크 삽입 자리] 2곳에 HBH-L15R의 naver.me 단축 링크를 넣어주세요. 본문은 네이버 쇼핑 커넥트 기준으로 작성됐으며 쿠팡 전용 표현이 없습니다. 이미지 3번은 비교 대상 한일 더슬림 HBH-S1200B 공식 이미지입니다."
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 쇼핑 커넥트 링크 삽입 자리 1/2] 2곳에 코니아기띠 플렉스 SoftBreeze의 naver.me 단축 링크를 넣어주세요. 본문은 네이버 쇼핑 커넥트 기준으로 작성됐으며 쿠팡 전용 표현이 없습니다. 이미지 3번은 비교 대상 AirMesh(KO72) 공식 착용 이미지입니다."
 }
