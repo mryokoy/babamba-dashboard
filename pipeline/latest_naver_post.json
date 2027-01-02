@@ -1,33 +1,32 @@
 {
   "date": "2027-01-02",
-  "slot": "morning",
+  "slot": "evening",
   "naver_blog": "mryokoy",
   "format": "v2_blockquote_emoji",
-  "category": "여행·숙소·나들이",
-  "title": "강릉 씨마크호텔 겨울 온수풀, 아기랑 가기 전에 꼭 볼 조건",
-  "search_keyword": "씨마크호텔 강릉 인피니티풀",
-  "recommended_publish_at": "2027-01-02 08:19 KST",
+  "category": "자동차·반려견·일상",
+  "title": "소프트99 글라코 G47 G4X 세트, 와이퍼 갈아도 앞유리 번질 때",
+  "search_keyword": "글라코 G47 G4X 세트",
+  "recommended_publish_at": "2027-01-02 20:17 KST",
   "target_product": {
-    "brand": "씨마크호텔 (SEAMARQ Hotel)",
-    "name": "강릉 씨마크호텔 (5성급, 네이버 여행 상품 ID 1_36534206)",
-    "official_url": "https://www.seamarqhotel.com/",
-    "naver_travel_url": "https://hotels.naver.com/accommodation/a/1_36534206",
-    "verified_price": 310837,
-    "verified_date": "2027-01-02 (공식 홈페이지 2027 룸온리 319,000원~·룸+풀 374,000원~·조식+풀 470,800원~ / 네이버 여행 2026-12-28 기준 310,837원~ 판매중 확인)",
-    "note": "강원 강릉시 해안로406번길 2 (033-650-7000). 5층 클럽 인피니티 실외 34m·실내 15m 연중 온수풀(06:30~21:00, 점검 11:00~12:00), 체크아웃 후 이용 불가. WINTER FAMILY STAY(2027.01.04~02.28, 470,800원~)."
+    "brand": "소프트99 (SOFT99)",
+    "name": "소프트99 기본형 유리관리 2종 세트 유막제거제 G47플러스(100ml) + 즉시건조 발수코팅제 G4X플러스(75ml) + 노란색 타월",
+    "official_url": "https://brand.naver.com/soft99/products/2002513384",
+    "naver_store_url": "https://brand.naver.com/soft99/products/2002513384",
+    "product_id": "2002513384",
+    "verified_price": 36800,
+    "verified_date": "2027-01-02 (네이버 공식 브랜드스토어 36,800원, 배송비 3,000원/5만 원 이상 무료, 평점 4.79·리뷰 3,026건 / 에누리 최저가 26,990원+배송비 4,000원)",
+    "note": "공식 수입사 (주)오토앤, 품번 04951(G4X), 생활화학제품 신고번호 EB20-07-0225. 유리 안쪽·특수가공유리·사이드미러 사용 금지, 10℃ 이하·고습도 시 마무리 후 10분간 물 접촉 금지."
   },
   "offer": {
-    "channel": "naver_travel_connect",
+    "channel": "naver_shopping_connect",
     "naver_connect_preferred": true,
-    "commission_rate": "4% (국내 호텔)",
     "search_url": "https://brandconnect.naver.com/1018361254596512/affiliate/products",
-    "search_keyword": "씨마크호텔",
-    "disclosure_line": "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다."
+    "search_keyword": "소프트99 글라코 G47 G4X",
+    "disclosure_line": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
   },
   "images": [
-    "pipeline/images/seamarq_gangneung_20270102_1.jpg",
-    "pipeline/images/seamarq_gangneung_20270102_2.jpg",
-    "pipeline/images/seamarq_gangneung_20270102_3.jpg"
+    "pipeline/images/soft99_glaco_20270102_1.jpg",
+    "pipeline/images/soft99_glaco_20270102_3.jpg"
   ],
-  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 여행 커넥트 링크 삽입 자리 1/2] 2곳에 씨마크호텔의 네이버 여행 커넥트(naver.me) 단축 링크를 넣어주세요. #내돈내산 태그 금지, 쿠팡 전용 표현 0건. 사진 3장은 모두 씨마크호텔 공식 홈페이지 이미지(1: 클럽 인피니티풀, 2: 프리미엄 디럭스 오션뷰 객실, 3: 1층 더 레스토랑)입니다."
+  "muse_note": "이모지를 절대 누락하지 말고 원문 그대로 유지하세요. 모든 소제목은 스마트에디터 ONE 인용구 박스로 서식 적용하고, 본문 내 [네이버 쇼핑 커넥트 링크 삽입 자리 1/2] 2곳에 소프트99 글라코 G47+G4X 2종 세트의 네이버 쇼핑 커넥트(naver.me) 단축 링크를 넣어주세요. 쿠팡 전용 표현 0건. 사진 2장은 중복 없는 공식 제품 이미지(1: 공식 브랜드스토어 세트 구성 컷, 2: 글라코 간편 유리관리 세트 박스+용기 컷)입니다."
 }
